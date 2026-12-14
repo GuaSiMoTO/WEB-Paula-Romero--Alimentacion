@@ -51,3 +51,15 @@ trailer/paula*
 
 # Tráiler: música y efectos del catálogo de HeyGen (licencia para usar en el vídeo, no para redistribuir)
 trailer/assets/audio/
+
+# Tráiler de lanzamiento tampoco se sube 
+trailer-lanzamiento/assets/web/
+trailer-lanzamiento/assets/audio/
+trailer-lanzamiento/renders/
+trailer-lanzamiento/snapshots/
+trailer-lanzamiento/.hyperframes/artifacts/
+trailer-lanzamiento/.hyperframes/backup/
+trailer-lanzamiento/.hyperframes/cache/
+trailer-lanzamiento/.hyperframes/preview/
+trailer-lanzamiento/.thumbnails/
+trailer-lanzamiento/.waveform-cache/

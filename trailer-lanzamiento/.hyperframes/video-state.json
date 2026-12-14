@@ -1,0 +1,763 @@
+{
+  "version": 1,
+  "historyId": "3492fb79-e35d-4bb5-a427-e55ec8593dec",
+  "currentRevision": "a454139f-5581-4b1c-b4a9-460ded30beb2",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "89da2e4c359b2122512956245134c2f98e61ed9fd5d0fc302d71c6eadc74598c",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\89\\89da2e4c359b2122512956245134c2f98e61ed9fd5d0fc302d71c6eadc74598c"
+    },
+    "CLAUDE.md": {
+      "hash": "89da2e4c359b2122512956245134c2f98e61ed9fd5d0fc302d71c6eadc74598c",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\89\\89da2e4c359b2122512956245134c2f98e61ed9fd5d0fc302d71c6eadc74598c"
+    },
+    "SPEC.md": {
+      "hash": "fd5be8a9927052a034276c302c549489052b62686416af47a03c9606566b8268",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\fd\\fd5be8a9927052a034276c302c549489052b62686416af47a03c9606566b8268"
+    },
+    "STORYLINES.md": {
+      "hash": "a25b92e21e40cf7e66ecc09ec80f67e667251ae32ec567146827b3ba1ed8d72d",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\a2\\a25b92e21e40cf7e66ecc09ec80f67e667251ae32ec567146827b3ba1ed8d72d"
+    },
+    "assets/audio/sfx/chapoteo.mp3": {
+      "hash": "efa4e493e4a279766402ea673eaaac94e14f8edc0e2161cda56aa0f34ef9fab1",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\ef\\efa4e493e4a279766402ea673eaaac94e14f8edc0e2161cda56aa0f34ef9fab1"
+    },
+    "assets/audio/sfx/impacto.mp3": {
+      "hash": "bfcfea5c0a6ec16354f7e3e4af6534e58ee44777db1c48eb83875ac3c95a838a",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\bf\\bfcfea5c0a6ec16354f7e3e4af6534e58ee44777db1c48eb83875ac3c95a838a"
+    },
+    "assets/audio/sfx/pop.mp3": {
+      "hash": "2765fc75c31a7c6dbe1d97f93381a9d1429643e70df03975fbde33f14f2c2c04",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\27\\2765fc75c31a7c6dbe1d97f93381a9d1429643e70df03975fbde33f14f2c2c04"
+    },
+    "assets/audio/sfx/subida.mp3": {
+      "hash": "ebe6345cbf4091dc7589548914b5b206f0917a096e65ac2c93cb8ae3f40c01e7",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\eb\\ebe6345cbf4091dc7589548914b5b206f0917a096e65ac2c93cb8ae3f40c01e7"
+    },
+    "assets/audio/sfx/whoosh-1.mp3": {
+      "hash": "288debbdf55451696e63109dbd95f0e98a34f3f7584ae41855a17fa860b3dbd3",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\28\\288debbdf55451696e63109dbd95f0e98a34f3f7584ae41855a17fa860b3dbd3"
+    },
+    "assets/audio/sfx/whoosh-2.mp3": {
+      "hash": "3d889ca2011181a932477408b46ded66549a3179a7183d7735af55b819ee4640",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\3d\\3d889ca2011181a932477408b46ded66549a3179a7183d7735af55b819ee4640"
+    },
+    "assets/audio/sfx/whoosh-3.mp3": {
+      "hash": "7bb0f183f589c996ffba9fdde5e41f76f561bb0d7dcd832291f9bc96cb82c355",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\7b\\7bb0f183f589c996ffba9fdde5e41f76f561bb0d7dcd832291f9bc96cb82c355"
+    },
+    "assets/fonts/Kanile-Light.ttf": {
+      "hash": "49a51030106dbca53ed1e4d7d9ed8d189e8617d8634a86e72d0c062cd8768f02",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\49\\49a51030106dbca53ed1e4d7d9ed8d189e8617d8634a86e72d0c062cd8768f02"
+    },
+    "assets/fonts/Kanile-Regular.ttf": {
+      "hash": "14a86920d03f48f0488eca0c076785474a39c1b5fff04cf85eb4e50af82b3f51",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\14\\14a86920d03f48f0488eca0c076785474a39c1b5fff04cf85eb4e50af82b3f51"
+    },
+    "assets/fonts/Kanile-Thin.ttf": {
+      "hash": "6473b41bb507ce8d18d6d8903a0bc451984e4de8a22e4fb645696b92c15dbc9b",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\64\\6473b41bb507ce8d18d6d8903a0bc451984e4de8a22e4fb645696b92c15dbc9b"
+    },
+    "assets/marca/logo-completo.jpg": {
+      "hash": "0cbec83427eabeb8e756d60cff3624d3ff130368bf3a982892b7f305ac8ef7b8",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\0c\\0cbec83427eabeb8e756d60cff3624d3ff130368bf3a982892b7f305ac8ef7b8"
+    },
+    "assets/marca/monograma.png": {
+      "hash": "a2463cdd47cbe3b2e17221fc5af86750ca508efad7d2392868ae7ff0dcbbcc5a",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\a2\\a2463cdd47cbe3b2e17221fc5af86750ca508efad7d2392868ae7ff0dcbbcc5a"
+    },
+    "assets/web/asesoramiento.jpg": {
+      "hash": "d5157fa455a779b148fad462922e2899884935b2eb7dd90bebcdc07c84f52985",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\d5\\d5157fa455a779b148fad462922e2899884935b2eb7dd90bebcdc07c84f52985"
+    },
+    "assets/web/inicio-en.jpg": {
+      "hash": "d0a5187767de49d92aaa95abbe26d630756db2fe58b7e990ba4f22d6625e9174",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\d0\\d0a5187767de49d92aaa95abbe26d630756db2fe58b7e990ba4f22d6625e9174"
+    },
+    "assets/web/inicio-noche.jpg": {
+      "hash": "811772795a7ab46dd12c0b1110178a9355a0d03c015ff1f78ed8756635b61d63",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\81\\811772795a7ab46dd12c0b1110178a9355a0d03c015ff1f78ed8756635b61d63"
+    },
+    "assets/web/inicio.jpg": {
+      "hash": "9e675d830d7c33904e35c59094621acdeebbab5e37dc7dd091fd004d9e15e56c",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\9e\\9e675d830d7c33904e35c59094621acdeebbab5e37dc7dd091fd004d9e15e56c"
+    },
+    "assets/web/move-space.jpg": {
+      "hash": "db830b53487c850d39e8393c77f0ef8414461074f38f51b1aba596abde866de5",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\db\\db830b53487c850d39e8393c77f0ef8414461074f38f51b1aba596abde866de5"
+    },
+    "assets/web/plan.jpg": {
+      "hash": "b08effbfb5cefe77c636d3b0c729680b2273bb84b51a66cb34255ff295b296d8",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\b0\\b08effbfb5cefe77c636d3b0c729680b2273bb84b51a66cb34255ff295b296d8"
+    },
+    "assets/web/receta.jpg": {
+      "hash": "5bda79a0b07ba1f4f7dc57fd97ba91a8dd2fef6cb6bdfce40c3f88d7323b213d",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\5b\\5bda79a0b07ba1f4f7dc57fd97ba91a8dd2fef6cb6bdfce40c3f88d7323b213d"
+    },
+    "assets/web/recetas.jpg": {
+      "hash": "3adcc7dd57b91ad79f07c0a8f1f3a48c573dd600ebdc6cc8cfd3b55a3563bbc4",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\3a\\3adcc7dd57b91ad79f07c0a8f1f3a48c573dd600ebdc6cc8cfd3b55a3563bbc4"
+    },
+    "assets/web/recursos.jpg": {
+      "hash": "a9fca038ccf79378ed2dfafc87d05e4cf32a983d36c9b72760d8df4cb4d1e95b",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\a9\\a9fca038ccf79378ed2dfafc87d05e4cf32a983d36c9b72760d8df4cb4d1e95b"
+    },
+    "compositions/fecha.html": {
+      "hash": "c79c36d1963addf5784a84cf9d870c8226a5d1c27c699abd12653714113f7b00",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\c7\\c79c36d1963addf5784a84cf9d870c8226a5d1c27c699abd12653714113f7b00"
+    },
+    "compositions/recorrido.html": {
+      "hash": "214215d85b5b8737a38dbb0301c10a624dd0034850bf4797e7ec640c801d9076",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\21\\214215d85b5b8737a38dbb0301c10a624dd0034850bf4797e7ec640c801d9076"
+    },
+    "hyperframes.json": {
+      "hash": "35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\35\\35a6d4ea79ebe911f0d81705f7aace5d8ff0316b745b0311d56af50c9c237cb7"
+    },
+    "index.html": {
+      "hash": "b7eeb941da8c5ecc80dac346499a4d808f9f3113dee2f8fd244638c0c2676025",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\b7\\b7eeb941da8c5ecc80dac346499a4d808f9f3113dee2f8fd244638c0c2676025"
+    },
+    "meta.json": {
+      "hash": "a357fc1265da276ff6389ec1f69e91abe0adc26c3f360440515b57cccb215c30",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\a3\\a357fc1265da276ff6389ec1f69e91abe0adc26c3f360440515b57cccb215c30"
+    },
+    "package.json": {
+      "hash": "e87444fe5f461e687f1cb474347c1a331e06611084115758422323e613d5f707",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\e8\\e87444fe5f461e687f1cb474347c1a331e06611084115758422323e613d5f707"
+    },
+    "assets/audio/musica.wav": {
+      "hash": "3e54e5a0c903b9b7c56744ba8d236fa1f2854ec754db9ee37b02830997d49b14",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\3e\\3e54e5a0c903b9b7c56744ba8d236fa1f2854ec754db9ee37b02830997d49b14"
+    },
+    "REVIEW.md": {
+      "hash": "275a8a833a3cf9fe036ada954c21e1de9f327cde444f683d8628f960d183e8c3",
+      "content": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\27\\275a8a833a3cf9fe036ada954c21e1de9f327cde444f683d8628f960d183e8c3"
+    }
+  },
+  "revisions": {
+    "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796302082120,
+      "endedAt": 1796302082155,
+      "files": {
+        "compositions/fecha.html": {
+          "before": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\b7\\b7543c4102766b819ad8a7460c2f60479ac45d8f5c74a94ebca1a1b408fb51ee",
+          "after": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\13\\1396e2809647ce652c08ff908acfb57416eb4e2c8e166370c7029ec944de086b"
+        },
+        "compositions/recorrido.html": {
+          "before": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\ac\\acac77e0d94fae8325afbf95ca157ce0a6af69b34ee1950868acd252596b5293",
+          "after": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\21\\214215d85b5b8737a38dbb0301c10a624dd0034850bf4797e7ec640c801d9076"
+        }
+      }
+    },
+    "4ba1c3a9-5383-42be-8d4b-23909054a7b2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796302155179,
+      "endedAt": 1796302155183,
+      "files": {
+        "compositions/fecha.html": {
+          "before": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\13\\1396e2809647ce652c08ff908acfb57416eb4e2c8e166370c7029ec944de086b",
+          "after": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\a8\\a8212f668ab3894a5e50ca9ee6a7bbfc11725e7cfdb276f4f126bd3ddb175269"
+        }
+      }
+    },
+    "6ae26553-5caa-43de-a69e-0b69ca24427f": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796302183212,
+      "endedAt": 1796302183216,
+      "files": {
+        "compositions/fecha.html": {
+          "before": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\a8\\a8212f668ab3894a5e50ca9ee6a7bbfc11725e7cfdb276f4f126bd3ddb175269",
+          "after": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\c7\\c79c36d1963addf5784a84cf9d870c8226a5d1c27c699abd12653714113f7b00"
+        }
+      }
+    },
+    "a454139f-5581-4b1c-b4a9-460ded30beb2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796302222791,
+      "endedAt": 1796302222795,
+      "files": {
+        "REVIEW.md": {
+          "before": null,
+          "after": "C:\\Users\\SSM\\.cache\\hyperframes\\history\\3492fb79-e35d-4bb5-a427-e55ec8593dec\\blobs\\27\\275a8a833a3cf9fe036ada954c21e1de9f327cde444f683d8628f960d183e8c3"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+      "id": "edded072-d34f-49c3-b987-91d6592b58fb"
+    },
+    "revisions": {
+      "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5": [
+        {
+          "id": "edded072-d34f-49c3-b987-91d6592b58fb",
+          "scope": "project",
+          "report": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\checks\\edded072-d34f-49c3-b987-91d6592b58fb.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796302104685,
+          "contentHash": "54a7e33e9ccbc4a2d8c0724f212da284ed5d0b87e869aeffa2d92ef20331d9b6",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "faa0bbc3-a930-449f-87ee-d2d699c99061",
+        "scope": "project",
+        "report": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\checks\\faa0bbc3-a930-449f-87ee-d2d699c99061.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796302028937,
+        "contentHash": "4f55274798407e9bc5bfabd84f26dccd72c9f80956b99db7a7972bd02ce88bad",
+        "revision": null,
+        "inputFingerprint": "3c1c9b3ee50626ec0b0964ce058071c2e87db1eeba497f16e4db1f48b9c8c944",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "6ae26553-5caa-43de-a69e-0b69ca24427f",
+      "id": "c4ef72ca-1fd3-4baa-ad14-aaea50126a80-1"
+    },
+    "revisions": {
+      "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5": [
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-0",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130871,
+          "contentHash": "7109f1c45d73446d3e2da2c57d1b404e21f061db3fcfaf7493fc39449efebf30",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-1",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-01-at-1.9s.png",
+          "time": 1.9,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130871,
+          "contentHash": "4f9e41a536466cbb6c1fb0526f24698962958d8eba94cc6eaeb55594eaf778a2",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-2",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-02-at-2.4s.png",
+          "time": 2.4,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130871,
+          "contentHash": "2cc878bb0499f960dba030f51cee4b5638d0002a44f89c448d33b94119df6f25",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-3",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-03-at-4.5s.png",
+          "time": 4.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130872,
+          "contentHash": "b1aed929a6e3c5d3e1c7b4db0310d6c3cf75499c38b2069fd1dc7cd851100abf",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-4",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-04-at-6.4s.png",
+          "time": 6.4,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130872,
+          "contentHash": "ed41781818a63ec62f8b2d8a110e36b6714a4caf7de432df3e43bef0c8642b42",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-5",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-05-at-8.3s.png",
+          "time": 8.3,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130876,
+          "contentHash": "fdb1ae8a2eb2f377e988cb6e204246b4884d24c6d20ac63cc96cdb301a0c7e91",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-6",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-06-at-10.2s.png",
+          "time": 10.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130877,
+          "contentHash": "890d1172e035751e3f977970ef52b6e0b0458b6f5359d63ff5d917d5b6b3bcc5",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-7",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-07-at-12s.png",
+          "time": 12,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130878,
+          "contentHash": "bb67cc3062ddaaf98e347d5de1f85800da92c84c6841555287ef66c7f95f7925",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-8",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-08-at-13.9s.png",
+          "time": 13.9,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130879,
+          "contentHash": "e931183115fce093d097146d4e7596eaed0fc64e8447504b6832f064d0921331",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-9",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-09-at-15.1s.png",
+          "time": 15.1,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130883,
+          "contentHash": "3819f68cef939ed2734a645b643c5dea6f30a5b5d69ce6f12b829e002df285ed",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-10",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-10-at-16s.png",
+          "time": 16,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130884,
+          "contentHash": "6a6a1d941c36a706a35038c76e6228f9e2e90e74dda0057b758abb652d6d04c6",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-11",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-11-at-16.9s.png",
+          "time": 16.9,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130885,
+          "contentHash": "d099821d70927a02e8f1ab7c9279111e0221cebfd9c52e176e5586ba0cb554b8",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-12",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-12-at-17.9s.png",
+          "time": 17.9,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130886,
+          "contentHash": "382bda0a537cee665ad0aed0c64840b151c6d8aba0ad856b2de36a6ff9addcea",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-13",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-13-at-19.5s.png",
+          "time": 19.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130888,
+          "contentHash": "f46d4a168d81d7085c698a37946f633cec38b0175d823bc91b28709973b97d78",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-14",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-14-at-21.5s.png",
+          "time": 21.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130891,
+          "contentHash": "894fe047dc306cd52d1d0a9d7994684f6407adbcbbd5519fa38291aa8da503d8",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-15",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-15-at-24s.png",
+          "time": 24,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130894,
+          "contentHash": "09765ddd2abac2e3011d58524e0c93367a1563eddbd013140810e4994d9e2838",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-16",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-16-at-29.5s.png",
+          "time": 29.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130896,
+          "contentHash": "f7823b72eb51d4c7392c545282ab40094b41e66e303199598de86813bfe08547",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "fe57dbb5-a954-4b9a-a1f0-f1cbc7d89d1f-17",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0889319f-976a-47fe-9e19-584a75119214\\frame-17-at-29.75s.png",
+          "time": 29.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302130899,
+          "contentHash": "f7823b72eb51d4c7392c545282ab40094b41e66e303199598de86813bfe08547",
+          "revision": "8a5df3bf-9bf9-4ba6-a4ab-21e9537947f5",
+          "inputFingerprint": "78c367129e025d2f78330f21a7862c2f0272e0dc26de76a4a1f840959cbcc506",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "4ba1c3a9-5383-42be-8d4b-23909054a7b2": [
+        {
+          "scope": "full",
+          "id": "838f634e-ad08-4adf-9f88-f46176a5c50f-0",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\ddd00a4c-0bff-4f7c-9039-2d4bd3d6a95a\\frame-00-at-20.2s.png",
+          "time": 20.2,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302163838,
+          "contentHash": "d1703ed7e24af61b657c70eb50947947e8a5c6fcc60ab9d03248cb44781f143a",
+          "revision": "4ba1c3a9-5383-42be-8d4b-23909054a7b2",
+          "inputFingerprint": "9e31320b60f40eb2e405a618cf788cdfd42c22269de32ca2ae6e37985faf82a2",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "838f634e-ad08-4adf-9f88-f46176a5c50f-1",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\ddd00a4c-0bff-4f7c-9039-2d4bd3d6a95a\\frame-01-at-21.5s.png",
+          "time": 21.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302163840,
+          "contentHash": "cffbd57b27532a950ba92b6113fb3f3a0db45fa5ce8f299eb4c8e1f2a85883ba",
+          "revision": "4ba1c3a9-5383-42be-8d4b-23909054a7b2",
+          "inputFingerprint": "9e31320b60f40eb2e405a618cf788cdfd42c22269de32ca2ae6e37985faf82a2",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "838f634e-ad08-4adf-9f88-f46176a5c50f-2",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\ddd00a4c-0bff-4f7c-9039-2d4bd3d6a95a\\frame-02-at-29.75s.png",
+          "time": 29.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302163843,
+          "contentHash": "f7823b72eb51d4c7392c545282ab40094b41e66e303199598de86813bfe08547",
+          "revision": "4ba1c3a9-5383-42be-8d4b-23909054a7b2",
+          "inputFingerprint": "9e31320b60f40eb2e405a618cf788cdfd42c22269de32ca2ae6e37985faf82a2",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "6ae26553-5caa-43de-a69e-0b69ca24427f": [
+        {
+          "scope": "full",
+          "id": "c4ef72ca-1fd3-4baa-ad14-aaea50126a80-0",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0bc8ded2-41de-4216-819f-eaddef720926\\frame-00-at-21.5s.png",
+          "time": 21.5,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302192786,
+          "contentHash": "dedbde825c32f6e00a5057a1c1e322e455298ede4091784a3d273ce1548b801e",
+          "revision": "6ae26553-5caa-43de-a69e-0b69ca24427f",
+          "inputFingerprint": "8b34b476f07bfb81b86dc39377ec9cf5c7cc8255c49cdd0508853a6a7f432978",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "c4ef72ca-1fd3-4baa-ad14-aaea50126a80-1",
+          "image": "C:\\Users\\SSM\\PROYECTOS\\WEB - Paula romero\\trailer-lanzamiento\\.hyperframes\\artifacts\\snapshots\\0bc8ded2-41de-4216-819f-eaddef720926\\frame-01-at-29.75s.png",
+          "time": 29.75,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796302192790,
+          "contentHash": "f7823b72eb51d4c7392c545282ab40094b41e66e303199598de86813bfe08547",
+          "revision": "6ae26553-5caa-43de-a69e-0b69ca24427f",
+          "inputFingerprint": "8b34b476f07bfb81b86dc39377ec9cf5c7cc8255c49cdd0508853a6a7f432978",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  }
+}

@@ -15,6 +15,7 @@
   <a href="https://www.typescriptlang.org"><img src="assets/tecnologias/typescript.png" alt="TypeScript" title="TypeScript" height="48" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://zod.dev"><img src="assets/tecnologias/zod.png" alt="Zod" title="Zod" height="48" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://vitest.dev"><img src="assets/tecnologias/vitest.png" alt="Vitest" title="Vitest" height="48" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://www.sanity.io"><img src="assets/tecnologias/sanity.png" alt="Sanity" title="Sanity" height="48" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.netlify.com"><img src="assets/tecnologias/netlify.png" alt="Netlify" title="Netlify" height="48" /></a>
 </p>
 

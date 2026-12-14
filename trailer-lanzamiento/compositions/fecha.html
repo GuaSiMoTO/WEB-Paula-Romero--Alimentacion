@@ -1,0 +1,80 @@
+<template>
+  <style>
+    @font-face { font-family: 'Kanile'; src: url('assets/fonts/Kanile-Regular.ttf'); font-weight: 400; }
+    /* Sin fondo propio: la tinta sube por encima del recorrido. */
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #fe-tinta { position: absolute; inset: 0; background: #1E0A02; }
+    .m { display: inline-block; overflow: hidden; vertical-align: top; padding: 0.12em 0.05em 0.18em; margin: -0.12em -0.05em -0.18em; }
+    .w { display: inline-block; }
+
+    /* Anuncio sobre tinta */
+    #fe-anuncio { position: absolute; left: 80px; top: 470px; color: #FFFDF8; font-family: 'Kanile'; letter-spacing: -0.01em; }
+    #fe-nueva { font-size: 120px; line-height: 1; white-space: nowrap; }
+    #fe-fecha { font-size: 168px; line-height: 0.95; white-space: nowrap; margin-top: 10px; }
+    #fe-marca { position: relative; display: inline-block; isolation: isolate; }
+    #fe-barra { position: absolute; left: -0.06em; right: -0.06em; top: -0.04em; bottom: -0.02em; background: #C3D19D; transform-origin: 0 50%; z-index: -1; }
+    #fe-url { position: absolute; left: 84px; top: 1010px; font-family: 'Inter'; font-weight: 700; font-size: 44px; letter-spacing: 0.01em; color: #FFFDF8; white-space: nowrap; }
+
+    /* Cierre sobre blanco */
+    #fe-blanco { position: absolute; inset: 0; background: #FFFFFF; }
+    #fe-logo { position: absolute; left: 240px; top: 300px; width: 600px; height: 398px; }
+    #fe-cierre { position: absolute; left: 0; top: 760px; width: 1080px; text-align: center; color: #1E0A02; }
+    #fe-tag { font-family: 'Inter'; font-weight: 700; font-size: 30px; letter-spacing: 0.22em; }
+    #fe-fecha2 { font-family: 'Kanile'; font-size: 150px; line-height: 1; letter-spacing: -0.01em; margin-top: 18px; white-space: nowrap; }
+    #fe-url2 { font-family: 'Inter'; font-weight: 700; font-size: 40px; margin-top: 34px; white-space: nowrap; }
+    #fe-guarda { display: inline-block; margin-top: 40px; padding: 18px 34px; border-radius: 999px; background: #1E0A02; color: #FFFDF8; font-family: 'Inter'; font-weight: 700; font-size: 32px; letter-spacing: 0.02em; }
+    .corchera { position: absolute; left: 0; top: 1560px; width: 1080px; height: 32px;
+      background:
+        radial-gradient(circle 16px, #4A5A28 15px, transparent 16px) -20px 0 / 320px 32px repeat-x,
+        radial-gradient(circle 16px, #C3D19D 15px, transparent 16px) 0 0 / 40px 32px repeat-x; }
+  </style>
+
+  <div id="root" data-composition-id="fecha" data-width="1080" data-height="1920">
+    <div id="fe-tinta"></div>
+    <div id="fe-anuncio">
+      <p id="fe-nueva"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">Nueva</span></span> <span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">web</span></span></p>
+      <p id="fe-fecha"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">Enero</span></span> <span class="m" data-layout-bleed="true"><span id="fe-marca" class="w" data-layout-bleed="true"><span id="fe-barra"></span>2027</span></span></p>
+    </div>
+    <p id="fe-url">paularomeroalimentacion.es</p>
+
+    <div id="fe-blanco"></div>
+    <img id="fe-logo" src="assets/marca/logo-completo.jpg" alt="Paula Romero Alimentación" />
+    <div id="fe-cierre">
+      <p id="fe-tag">NUEVA WEB</p>
+      <p id="fe-fecha2"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">Enero</span></span> <span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">2027</span></span></p>
+      <p id="fe-url2">paularomeroalimentacion.es</p>
+      <p id="fe-guarda">Guarda la fecha</p>
+    </div>
+    <div id="fe-corchera" class="corchera"></div>
+  </div>
+
+  <script>
+    // Tiempos locales: la escena empieza en el compás de 18,775 s. Un compás = 1,875 s.
+    const tl = gsap.timeline({ paused: true });
+
+    // La tinta sube en el impacto y aparece la fecha.
+    tl.fromTo('#fe-tinta', { yPercent: 100 }, { yPercent: 0, duration: 0.3, ease: 'power3.out' }, 0);
+    tl.fromTo('#fe-nueva .w', { yPercent: 145 }, { yPercent: 0, duration: 0.34, ease: 'power3.out', stagger: 0.07 }, 0.12);
+    tl.fromTo('#fe-fecha .w', { yPercent: 145 }, { yPercent: 0, duration: 0.4, ease: 'power3.out', stagger: 0.12 }, 0.36);
+    // Bloque salvia detrás de «2027», que pasa a tinta.
+    tl.fromTo('#fe-barra', { scaleX: 0 }, { scaleX: 1, duration: 0.35, ease: 'power3.inOut' }, 0.95);
+    tl.fromTo('#fe-marca', { color: '#FFFDF8' }, { color: '#1E0A02', duration: 0.15, ease: 'none' }, 1.08);
+    // La dirección, en el compás siguiente.
+    tl.fromTo('#fe-url', { opacity: 0, filter: 'blur(8px)' }, { opacity: 1, filter: 'blur(0px)', duration: 0.25, ease: 'power2.out' }, 1.875);
+
+    // Campo blanco y cierre (compás de 22,525 s). Cada capa de texto solo existe sobre su fondo.
+    tl.set('#fe-cierre', { opacity: 0 }, 0);
+    tl.set('#fe-cierre', { opacity: 1 }, 4.1);
+    tl.set('#fe-anuncio, #fe-url', { opacity: 0 }, 4.15);
+    tl.fromTo('#fe-blanco', { yPercent: 100 }, { yPercent: 0, duration: 0.4, ease: 'power3.inOut' }, 3.75);
+    tl.fromTo('#fe-logo', { clipPath: 'inset(0% 50% 0% 50%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 0.45, ease: 'power3.out' }, 4.1);
+    tl.fromTo('#fe-tag', { opacity: 0 }, { opacity: 1, duration: 0.25, ease: 'power2.out' }, 4.45);
+    tl.fromTo('#fe-fecha2 .w', { yPercent: 145 }, { yPercent: 0, duration: 0.38, ease: 'power3.out', stagger: 0.1 }, 4.55);
+    tl.fromTo('#fe-url2', { opacity: 0, filter: 'blur(8px)' }, { opacity: 1, filter: 'blur(0px)', duration: 0.25, ease: 'power2.out' }, 5.0);
+    tl.fromTo('#fe-guarda', { scale: 0.85, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: 'back.out(2)' }, 5.35);
+    tl.fromTo('#fe-corchera', { x: -1300 }, { x: 0, duration: 0.6, ease: 'power3.out' }, 5.35);
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines['fecha'] = tl;
+  </script>
+</template>

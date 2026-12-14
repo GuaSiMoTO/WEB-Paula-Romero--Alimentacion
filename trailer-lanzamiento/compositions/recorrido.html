@@ -1,0 +1,123 @@
+<template>
+  <style>
+    @font-face { font-family: 'Kanile'; src: url('assets/fonts/Kanile-Regular.ttf'); font-weight: 400; }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #F5F1E6; }
+    #rec-salvia { position: absolute; inset: 0; background: #C3D19D; opacity: 0; }
+
+    /* Móvil: carcasa en tinta y pantalla de 600 x 1340 (capturas a 1170 px → escala 0,5128) */
+    #rec-movil { position: absolute; left: 220px; top: 480px; width: 640px; height: 1380px; border-radius: 96px; background: #1E0A02; transform-origin: 50% 0%; }
+    #rec-pantalla { position: absolute; left: 20px; top: 20px; width: 600px; height: 1340px; border-radius: 76px; overflow: hidden; background: #FFFFFF; }
+    .rec-pag, .rec-flash { position: absolute; inset: 0; overflow: hidden; background: #FFFFFF; }
+    .rec-pag img, .rec-flash img { position: absolute; left: 0; top: 0; width: 600px; display: block; }
+    .rec-flash { opacity: 0; }
+    #rec-isla { position: absolute; left: 255px; top: 38px; width: 130px; height: 36px; border-radius: 18px; background: #1E0A02; }
+
+    /* Textos de la banda superior */
+    .rec-bloque { position: absolute; left: 80px; top: 200px; width: 920px; color: #1E0A02; }
+    .rec-tag { font-family: 'Inter'; font-weight: 700; font-size: 30px; letter-spacing: 0.22em; margin-bottom: 18px; }
+    .rec-titulo { font-family: 'Kanile'; font-size: 92px; line-height: 0.98; letter-spacing: -0.01em; }
+    #rec-gancho .rec-titulo { font-size: 112px; }
+    .rec-linea { display: block; white-space: nowrap; }
+    .m { display: inline-block; overflow: hidden; vertical-align: top; padding: 0.12em 0.05em 0.18em; margin: -0.12em -0.05em -0.18em; }
+    .w { display: inline-block; }
+    .rec-palabra { position: absolute; left: 80px; top: 230px; font-family: 'Kanile'; font-size: 120px; line-height: 1; color: #1E0A02; white-space: nowrap; opacity: 0; }
+  </style>
+
+  <div id="root" data-composition-id="recorrido" data-width="1080" data-height="1920">
+    <div id="rec-salvia"></div>
+
+    <!-- Gancho -->
+    <div id="rec-gancho" class="rec-bloque">
+      <p class="rec-titulo">
+        <span class="rec-linea"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">Mi</span></span> <span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">nueva</span></span> <span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">web</span></span></span>
+        <span class="rec-linea"><span class="m" data-layout-bleed="true"><span class="w g2" data-layout-bleed="true">llega</span></span> <span class="m" data-layout-bleed="true"><span class="w g2" data-layout-bleed="true">en</span></span> <span class="m" data-layout-bleed="true"><span class="w g2" data-layout-bleed="true">enero</span></span></span>
+      </p>
+    </div>
+
+    <!-- Paradas: etiqueta + frase -->
+    <div id="rec-t1" class="rec-bloque"><p class="rec-tag"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">INICIO</span></span></p><p class="rec-titulo"><span class="rec-linea"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">Asesoramiento</span></span></span><span class="rec-linea"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">100 % online</span></span></span></p></div>
+    <div id="rec-t2" class="rec-bloque"><p class="rec-tag"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">ENCUENTRA TU PLAN</span></span></p><p class="rec-titulo"><span class="rec-linea"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">Tu plan</span></span></span><span class="rec-linea"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">en un minuto</span></span></span></p></div>
+    <div id="rec-t3" class="rec-bloque"><p class="rec-tag"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">RECETAS</span></span></p><p class="rec-titulo"><span class="rec-linea"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">Ideas rápidas</span></span></span><span class="rec-linea"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">para cada día</span></span></span></p></div>
+    <div id="rec-t4" class="rec-bloque"><p class="rec-tag"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">RECURSOS</span></span></p><p class="rec-titulo"><span class="rec-linea"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">Guías y plantillas</span></span></span><span class="rec-linea"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">para descargar</span></span></span></p></div>
+    <div id="rec-t5" class="rec-bloque"><p class="rec-tag"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">MOVE SPACE</span></span></p><p class="rec-titulo"><span class="rec-linea"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">Muévete</span></span></span><span class="rec-linea"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">en comunidad</span></span></span></p></div>
+    <div id="rec-t6" class="rec-bloque"><p class="rec-tag"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">ASESORAMIENTO</span></span></p><p class="rec-titulo"><span class="rec-linea"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">Un plan hecho</span></span></span><span class="rec-linea"><span class="m" data-layout-bleed="true"><span class="w" data-layout-bleed="true">a tu medida</span></span></span></p></div>
+
+    <!-- Subidón: una palabra cada dos golpes -->
+    <p id="rec-w1" class="rec-palabra">Recetas</p>
+    <p id="rec-w2" class="rec-palabra">Tu plan</p>
+    <p id="rec-w3" class="rec-palabra">Español · English</p>
+    <p id="rec-w4" class="rec-palabra">Modo noche</p>
+
+    <div id="rec-movil">
+      <div id="rec-pantalla" data-layout-allow-overflow>
+        <div id="rec-p1" class="rec-pag"><img src="assets/web/inicio.jpg" alt="Portada de la web" /></div>
+        <div id="rec-p2" class="rec-pag"><img src="assets/web/plan.jpg" alt="Encuentra tu plan" /></div>
+        <div id="rec-p3" class="rec-pag"><img src="assets/web/recetas.jpg" alt="Recetas" /></div>
+        <div id="rec-p4" class="rec-pag"><img src="assets/web/recursos.jpg" alt="Recursos" /></div>
+        <div id="rec-p5" class="rec-pag"><img src="assets/web/move-space.jpg" alt="Move Space" /></div>
+        <div id="rec-p6" class="rec-pag"><img src="assets/web/asesoramiento.jpg" alt="Asesoramiento" /></div>
+        <div id="rec-f1" class="rec-flash"><img src="assets/web/receta.jpg" alt="Una receta" /></div>
+        <div id="rec-f2" class="rec-flash"><img src="assets/web/recursos.jpg" alt="Recursos" style="top: -660px" /></div>
+        <div id="rec-f3" class="rec-flash"><img src="assets/web/plan.jpg" alt="Asistente del plan" style="top: -640px" /></div>
+        <div id="rec-f4" class="rec-flash"><img src="assets/web/recetas.jpg" alt="Recetas" style="top: -700px" /></div>
+        <div id="rec-f5" class="rec-flash"><img src="assets/web/inicio-en.jpg" alt="La web en inglés" /></div>
+        <div id="rec-f6" class="rec-flash"><img src="assets/web/move-space.jpg" alt="Move Space" style="top: -1450px" /></div>
+        <div id="rec-f7" class="rec-flash"><img src="assets/web/inicio-noche.jpg" alt="La web en modo noche" /></div>
+        <div id="rec-f8" class="rec-flash"><img src="assets/web/asesoramiento.jpg" alt="Asesoramiento" /></div>
+      </div>
+      <div id="rec-isla"></div>
+    </div>
+  </div>
+
+  <script>
+    // Pista B a 128 bpm: compás n en 0,025 + 1,875·n s; golpe k en 0,025 + 0,46875·k s.
+    const f = (t) => Math.round(t * 30) / 30;
+    const compas = (n) => f(0.025 + 1.875 * n);
+    const golpe = (k) => f(0.025 + 0.46875 * k);
+    const tl = gsap.timeline({ paused: true });
+
+    const entra = (sel, t) => tl.fromTo(`${sel} .w`, { yPercent: 145 }, { yPercent: 0, duration: 0.34, ease: 'power3.out', stagger: 0.06, immediateRender: t > 0 ? true : false }, t);
+    const sale = (sel, t) => tl.fromTo(`${sel} .w`, { yPercent: 0 }, { yPercent: -145, duration: 0.24, ease: 'power2.in', stagger: 0.03, immediateRender: false }, t);
+
+    // Gancho: «Mi nueva web» ya está en el fotograma 0; «llega en enero» en el compás 1.
+    tl.fromTo('#rec-gancho .g2', { yPercent: 145 }, { yPercent: 0, duration: 0.34, ease: 'power3.out', stagger: 0.07 }, compas(1) - 0.05);
+    tl.fromTo('#rec-movil', { scale: 0.97 }, { scale: 1, duration: 0.5, ease: 'back.out(2)', immediateRender: false }, compas(1));
+    tl.fromTo('#rec-p1 img', { y: 0 }, { y: -700, duration: 3.2, ease: 'power1.inOut' }, compas(1) + 0.3);
+    sale('#rec-gancho', compas(2) - 0.28);
+    tl.set('#rec-gancho', { opacity: 0 }, compas(2));
+
+    // Seis paradas, una por compás (la primera sin cambio de pantalla).
+    const scroll = [null, -700, -700, -650, -1450, -600];
+    for (let i = 1; i <= 6; i++) {
+      const t = compas(i + 1);
+      // Cada bloque solo existe mientras está en pantalla (así no queda texto escondido tras el móvil).
+      tl.set(`#rec-t${i}`, { opacity: 0 }, 0);
+      tl.set(`#rec-t${i}`, { opacity: 1 }, t);
+      entra(`#rec-t${i}`, t + 0.02);
+      sale(`#rec-t${i}`, i < 6 ? compas(i + 2) - 0.26 : compas(8) - 0.2);
+      tl.set(`#rec-t${i}`, { opacity: 0 }, i < 6 ? compas(i + 2) : compas(8));
+      if (i > 1) {
+        tl.set(`#rec-p${i}`, { x: 600 }, 0);
+        tl.fromTo(`#rec-p${i}`, { x: 600 }, { x: 0, duration: 0.4, ease: 'power3.inOut', immediateRender: false }, t - 0.15);
+        tl.fromTo(`#rec-p${i} img`, { y: 0 }, { y: scroll[i - 1], duration: 1.35, ease: 'power1.inOut' }, t + 0.3);
+      }
+    }
+
+    // Subidón: fondo salvia y una pantalla distinta en cada golpe (cortes secos).
+    tl.set('#rec-salvia', { opacity: 1 }, compas(8));
+    for (let k = 0; k < 8; k++) {
+      const t = golpe(32 + k);
+      tl.set(`#rec-f${k + 1}`, { opacity: 1 }, t);
+      tl.fromTo('#rec-movil', { scale: 1.025 }, { scale: 1, duration: 0.22, ease: 'power2.out', immediateRender: false }, t);
+      if (k % 2 === 0) {
+        const w = `#rec-w${k / 2 + 1}`;
+        tl.set(w, { opacity: 1 }, t);
+        tl.fromTo(w, { scale: 1.06 }, { scale: 1, duration: 0.25, ease: 'power2.out', immediateRender: false }, t);
+        if (k > 0) tl.set(`#rec-w${k / 2}`, { opacity: 0 }, t);
+      }
+    }
+
+    window.__timelines = window.__timelines || {};
+    window.__timelines['recorrido'] = tl;
+  </script>
+</template>
