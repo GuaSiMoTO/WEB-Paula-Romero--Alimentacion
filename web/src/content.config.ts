@@ -40,6 +40,18 @@ const recetas = defineCollection({
     publicada: z.boolean().default(true),
     ejemplo: z.boolean().default(false),
     url,
+    /** Foto del plato, solo desde Sanity (src/sanity/imagen.ts). */
+    foto: z
+      .object({
+        src: z.string(),
+        srcset: z.string(),
+        ancho: z.number(),
+        alto: z.number(),
+        posicion: z.string(),
+        alt: z.string().optional(),
+        altEn: z.string().optional(),
+      })
+      .optional(),
   }),
 });
 

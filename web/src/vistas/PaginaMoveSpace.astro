@@ -17,6 +17,8 @@ const p = t.paginas.moveSpace;
 const f = t.formulario;
 const site = datosSite(idioma);
 const ms = site.moveSpace;
+// Fotos de la galería subidas en Sanity; sin ellas se ven los huecos.
+const galeria = site.fotos?.moveSpace ?? [];
 const orden = { abierta: 0, proxima: 1, completa: 2, celebrada: 3 } as const;
 const ediciones = (await getCollection('ediciones'))
   .map((e) => traducido(e.data, idioma))
@@ -85,7 +87,9 @@ const privacidad = await enlaceLegal('privacidad', idioma);
         <h2 id="galeria-titulo" class="section__title">{p.galeria}</h2>
       </header>
       <div class="galeria galeria--3">
-        {p.fotos.map((foto) => <Foto etiqueta={foto} />)}
+        {galeria.length > 0
+          ? galeria.map((imagen) => <Foto etiqueta={p.galeria} imagen={imagen} sizes="(min-width: 980px) 33vw, 100vw" />)
+          : p.fotos.map((foto) => <Foto etiqueta={foto} />)}
       </div>
       <p class="nota-pendiente">{p.autorizacion}</p>
     </div>

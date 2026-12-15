@@ -14,12 +14,13 @@ import faqEs from '../data/faq.json';
 import faqEn from '../data/en/faq.json';
 import type { Idioma } from './rutas';
 import type { Planes } from '../lib/planes';
+import type { FotosWeb } from '../lib/imagen';
 
 export type { Plan, PlanId, Planes, Prestacion } from '../lib/planes';
 import { sanityActivo } from '../sanity/cliente';
 import { cargarUnicos } from '../sanity/unicos';
 
-export type Site = typeof siteEs;
+export type Site = typeof siteEs & { fotos?: FotosWeb };
 export type Faq = typeof faqEs;
 
 const sanity = sanityActivo ? await cargarUnicos() : null;

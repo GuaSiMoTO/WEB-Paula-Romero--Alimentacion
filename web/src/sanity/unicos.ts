@@ -7,6 +7,7 @@
  */
 import { consultar, limpiar } from './cliente';
 import { PLAN_IDS, type PlanId } from '../lib/planes';
+import { prepararImagenes } from './imagen';
 
 type Doc = Record<string, any>;
 type Idioma = 'es' | 'en';
@@ -23,7 +24,7 @@ const IDS = [
 
 export async function cargarUnicos() {
   const docs = await consultar<Doc[]>(`*[_id in $ids]`, { ids: IDS.flatMap((id) => [id, `${id}-en`]) });
-  const porId = new Map(docs.map((d) => [d._id as string, limpiar<Doc>(d)]));
+  const porId = new Map(docs.map((d) => [d._id as string, limpiar<Doc>(prepararImagenes(d))]));
   for (const id of IDS) if (!porId.has(id)) throw new Error(`Falta en Sanity el documento «${id}».`);
 
   const doc = (id: string, idioma: Idioma): Doc =>
@@ -51,6 +52,17 @@ export async function cargarUnicos() {
       email: ajustesEs.email,
       pieFrase: ajustes.pieFrase,
       nav,
+      // Las fotos se suben una vez, en los documentos en español.
+      fotos: {
+        inicioAccion: doc('paginaInicio', 'es').fotoAccion,
+        inicioCocina: doc('paginaInicio', 'es').fotoCocina,
+        retratoInicio: doc('paginaInicio', 'es').retrato,
+        retrato: doc('paginaSobreMi', 'es').retrato,
+        sobreMiPiscina: doc('paginaSobreMi', 'es').fotoPiscina,
+        sobreMiEquipo: doc('paginaSobreMi', 'es').fotoEquipo,
+        stenfit: doc('paginaAsesoramiento', 'es').capturaStenfit,
+        moveSpace: doc('paginaMoveSpace', 'es').galeria ?? [],
+      },
       pilares: inicio.pilares ?? [],
       objetivos: inicio.objetivos ?? [],
       sobreMi: {

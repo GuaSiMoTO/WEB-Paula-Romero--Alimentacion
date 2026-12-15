@@ -8,6 +8,7 @@
  */
 import type { Loader } from 'astro/loaders';
 import { consultar, limpiar } from './cliente';
+import { prepararImagenes } from './imagen';
 import { portableTextAHtml, textoAHtml } from './html';
 
 type Entrada = { id: string; data: Record<string, unknown>; html?: string };
@@ -42,11 +43,11 @@ export const recetasSanity = () =>
   loaderSanity('recetas', async () => {
     const docs = await consultar<Doc[]>(`*[_type == "receta" && defined(slug.current)]{
       titulo, "slug": slug.current, descripcion, tipo, minutos, raciones, ingredientes, pasos,
-      consejo, fecha, destacada, publicada, ejemplo,
+      consejo, fecha, destacada, publicada, ejemplo, foto,
       en{titulo, "slug": slug.current, descripcion, ingredientes, pasos, consejo}
     }`);
     return docs.flatMap((d) => {
-      const { slug, consejo, en, ...resto } = limpiar<Doc>(d);
+      const { slug, consejo, en, ...resto } = limpiar<Doc>(prepararImagenes(d));
       const es: Entrada = { id: slug, data: resto, html: textoAHtml(consejo) };
       if (!traducida(en)) return [es];
       return [

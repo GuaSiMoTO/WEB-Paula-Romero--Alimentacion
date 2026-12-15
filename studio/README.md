@@ -25,6 +25,23 @@ Panel desde el que Paula editará el contenido de la web sin tocar código. Los 
 
 El **menú de navegación** (`nav` de `site.json`) se queda en el código, porque sus enlaces dependen de las rutas de la web.
 
+## Fotos
+
+Cada hueco «Foto propia» de la web se rellena subiendo la foto en Sanity. Mientras un hueco no tenga foto, la web sigue mostrando el marcador.
+
+| Hueco | Dónde se sube |
+| --- | --- |
+| Portada: foto en acción, cocina y retrato de la sección «Sobre mí» | Páginas › Inicio › Español |
+| Página «Sobre mí»: retrato, piscina y equipo | Páginas › Sobre mí › Español |
+| Captura de Stenfit | Páginas › Asesoramiento › Español |
+| Galería de Move Space (de tres en tres) | Páginas › Move Space › Español |
+| Foto de cada receta | Recetas › la receta |
+
+- Las fotos se suben solo en el documento en español; la versión inglesa usa las mismas.
+- Con el botón del punto de mira se marca la parte importante (la cara, el plato) y la web la mantiene a la vista al recortar.
+- «Descripción de la foto» y «Descripción en inglés» son el texto alternativo para lectores de pantalla y Google.
+- La web pide cada foto al CDN de Sanity en el tamaño justo y en WebP o AVIF, así que se puede subir la original sin reducirla.
+
 ## Uso
 
 ```bash

@@ -14,7 +14,7 @@ const firma = ['firma.svg', 'firma.png'].find((f) => fs.existsSync(path.join(pro
 ---
 <section class="section section--air sobre" aria-labelledby="sobre-titulo">
   <div class="wrap sobre__grid">
-    <Foto etiqueta={t.sobreMi.foto} class="sobre__foto" />
+    <Foto etiqueta={t.sobreMi.foto} class="sobre__foto" imagen={site.fotos?.retratoInicio ?? site.fotos?.retrato} sizes="(min-width: 980px) 40vw, 100vw" />
     <div class="sobre__copy">
       <p class="kicker">{t.sobreMi.kicker}</p>
       <h2 id="sobre-titulo" class="section__title">{site.sobreMi.titulo}</h2>

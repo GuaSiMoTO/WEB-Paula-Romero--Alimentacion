@@ -15,6 +15,9 @@ const VERSION_API = '2025-02-19';
 
 export const sanityActivo = Boolean(projectId);
 
+/** Proyecto y dataset activos (para las direcciones de las imágenes). */
+export const origenSanity = { projectId, dataset };
+
 /** Ejecuta una consulta GROQ y devuelve su resultado. */
 export async function consultar<T>(consulta: string, params: Record<string, unknown> = {}): Promise<T> {
   if (!projectId) throw new Error('Falta SANITY_PROJECT_ID.');

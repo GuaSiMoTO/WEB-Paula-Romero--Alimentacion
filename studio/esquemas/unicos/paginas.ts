@@ -1,5 +1,8 @@
 import {defineArrayMember, defineField, defineType} from 'sanity'
 
+import {soloEnEspanol} from '../idioma'
+import {campoFoto} from '../objetos/foto'
+
 /** Lista de pares título + texto. */
 const lista = (name: string, title: string, description?: string) =>
   defineField({
@@ -39,6 +42,13 @@ export const paginaInicio = defineType({
     }),
     lista('pilares', 'Pilares'),
     lista('objetivos', 'Objetivos'),
+    campoFoto('fotoAccion', 'Foto de la portada: en acción', 'La foto grande junto al titular: entrenando, nadando, en movimiento…'),
+    campoFoto('fotoCocina', 'Foto de la portada: cocina o plato', 'La foto pequeña de la portada.'),
+    campoFoto(
+      'retrato',
+      'Retrato de la sección «Sobre mí» del inicio',
+      'Si lo dejas vacío, se usa el retrato de la página «Sobre mí».',
+    ),
   ],
   preview: {prepare: () => ({title: 'Página de inicio'})},
 })
@@ -48,6 +58,7 @@ export const paginaSobreMi = defineType({
   title: 'Sobre mí',
   type: 'document',
   fields: [
+    campoFoto('retrato', 'Retrato', 'Sale arriba en la página «Sobre mí». Mejor en vertical.'),
     defineField({name: 'titulo', title: 'Título', type: 'string', validation: (r) => r.required()}),
     parrafos('texto', 'Presentación'),
     parrafos('historia', 'Mi historia'),
@@ -64,6 +75,8 @@ export const paginaSobreMi = defineType({
       description: 'Se muestra en la página mientras haya texto pendiente. Déjalo vacío cuando esté todo listo.',
       type: 'string',
     }),
+    campoFoto('fotoPiscina', 'Foto: en la piscina'),
+    campoFoto('fotoEquipo', 'Foto: con el equipo'),
   ],
   preview: {prepare: () => ({title: 'Sobre mí'})},
 })
@@ -105,6 +118,7 @@ export const paginaAsesoramiento = defineType({
     }),
     lista('adaptacion', 'Cómo se adapta el plan'),
     lista('herramientas', 'Herramientas (Stenfit, WhatsApp…)'),
+    campoFoto('capturaStenfit', 'Captura de Stenfit', 'Una captura del menú semanal en la app.'),
   ],
   preview: {prepare: () => ({title: 'Asesoramiento'})},
 })
@@ -123,6 +137,16 @@ export const paginaMoveSpace = defineType({
       title: 'Mensaje predefinido de WhatsApp',
       type: 'text',
       rows: 2,
+    }),
+    defineField({
+      name: 'galeria',
+      title: 'Galería de fotos',
+      description: 'Fotos de las ediciones. Se ven de tres en tres; solo con la autorización de quien aparece.',
+      type: 'array',
+      of: [defineArrayMember({type: 'foto'})],
+      options: {layout: 'grid'},
+      hidden: soloEnEspanol,
+      validation: (r) => r.max(9),
     }),
   ],
   preview: {prepare: () => ({title: 'Página de Move Space'})},

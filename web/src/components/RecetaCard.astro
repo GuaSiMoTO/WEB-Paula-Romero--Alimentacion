@@ -14,7 +14,7 @@ const Titulo = nivel;
 ---
 <article class="receta-card" data-filtro-item="recetas" data-valor={r.tipo}>
   <a class="receta-card__link" href={rutaReceta(urlDe(receta), idioma)}>
-    <Foto etiqueta={r.titulo.toLowerCase()} class="receta__foto" />
+    <Foto etiqueta={r.titulo.toLowerCase()} class="receta__foto" imagen={r.foto} sizes="(min-width: 980px) 33vw, (min-width: 640px) 50vw, 100vw" />
     <p class="receta__meta">{t.recetas.tipos[r.tipo]} · {r.minutos} min</p>
     <Titulo class="receta__title">{r.titulo}</Titulo>
     <p class="receta-card__desc">{r.descripcion}</p>

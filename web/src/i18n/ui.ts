@@ -33,7 +33,7 @@ const es = {
   hero: {
     kicker: 'Asesoramiento nutricional online',
     verPlanes: 'Ver planes y precios',
-    fotoPiscina: 'Paula en el borde de la piscina',
+    fotoAccion: 'Paula en acción',
     fotoCocina: 'Paula en su cocina',
     pilares: 'Pilares',
     cien: '100 %',
@@ -357,7 +357,7 @@ const en: Textos = {
   hero: {
     kicker: 'Online nutrition coaching',
     verPlanes: 'See plans and prices',
-    fotoPiscina: 'Paula at the edge of the pool',
+    fotoAccion: 'Paula in action',
     fotoCocina: 'Paula in her kitchen',
     pilares: 'Pillars',
     cien: '100%',

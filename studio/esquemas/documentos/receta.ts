@@ -1,6 +1,7 @@
 import {defineArrayMember, defineField, defineType} from 'sanity'
 
 import {traduccion} from '../idioma'
+import {campoFoto} from '../objetos/foto'
 
 export const receta = defineType({
   name: 'receta',
@@ -27,6 +28,7 @@ export const receta = defineType({
         r.max(160).warning('Google suele cortar las descripciones de más de 160 caracteres.'),
       ],
     }),
+    campoFoto('foto', 'Foto del plato', 'Sale en la tarjeta de la receta y arriba en su página.'),
     defineField({
       name: 'tipo',
       title: 'Tipo',

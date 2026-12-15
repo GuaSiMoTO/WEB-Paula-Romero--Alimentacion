@@ -52,7 +52,7 @@ const fechaTexto = r.fecha.toLocaleDateString(t.recetas.locale, { day: 'numeric'
     </header>
 
     <div class="wrap receta-detalle__grid">
-      <Foto etiqueta={r.titulo.toLowerCase()} class="receta-detalle__foto" />
+      <Foto etiqueta={r.titulo.toLowerCase()} class="receta-detalle__foto" imagen={r.foto} prioridad />
       <div class="receta-detalle__cuerpo">
         <section aria-labelledby="ingredientes-titulo">
           <h2 id="ingredientes-titulo" class="receta-detalle__h2">{t.recetas.ingredientes}</h2>

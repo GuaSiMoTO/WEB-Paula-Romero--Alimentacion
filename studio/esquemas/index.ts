@@ -4,6 +4,7 @@ import {receta} from './documentos/receta'
 import {recurso} from './documentos/recurso'
 import {testimonio} from './documentos/testimonio'
 import {textoLegal} from './documentos/textoLegal'
+import {foto} from './objetos/foto'
 import {tabla} from './objetos/tabla'
 import {textoEnriquecido} from './objetos/textoEnriquecido'
 import {tituloTexto} from './objetos/tituloTexto'
@@ -33,6 +34,7 @@ export const SINGLETONS = UNICOS.flatMap((tipo) => [
 
 export const tiposDeEsquema = [
   // Objetos
+  foto,
   tituloTexto,
   tabla,
   textoEnriquecido,

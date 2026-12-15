@@ -1,9 +1,9 @@
 ---
 /**
- * Fotografía de la web. Con `src` pinta la foto real; sin `src` deja el marcador
- * hasta que Paula entregue su material. Para cambiar un hueco por su foto basta
- * con añadir `src` (ruta en /public), `alt`, `ancho` y `alto`.
+ * Fotografía de la web. Con `imagen` (desde Sanity) o `src` (ruta en /public) pinta
+ * la foto real; sin ninguna deja el marcador hasta que Paula suba la suya.
  */
+import type { Imagen } from '../lib/imagen';
 import { idiomaDe } from '../i18n/rutas';
 import { textos } from '../i18n/ui';
 
@@ -11,16 +11,38 @@ interface Props {
   etiqueta: string;
   class?: string;
   forma?: 'rect' | 'arco' | 'circulo' | 'estrella';
+  imagen?: Imagen;
+  /** Ancho aproximado del hueco, para que el navegador elija el tamaño de la foto. */
+  sizes?: string;
   src?: string;
   alt?: string;
   ancho?: number;
   alto?: number;
+  /** La primera foto visible de la página se carga sin esperar. */
+  prioridad?: boolean;
 }
-const { etiqueta, class: cls = '', forma = 'rect', src, alt, ancho, alto } = Astro.props;
-const t = textos(idiomaDe(Astro.currentLocale));
+const { etiqueta, class: cls = '', forma = 'rect', imagen, sizes = '(min-width: 980px) 50vw, 100vw', src, alt, ancho, alto, prioridad = false } = Astro.props;
+const idioma = idiomaDe(Astro.currentLocale);
+const t = textos(idioma);
+const altImagen = imagen && ((idioma === 'en' ? imagen.altEn : imagen.alt) ?? imagen.alt ?? etiqueta);
+const carga = prioridad ? 'eager' : 'lazy';
 ---
-{src ? (
-  <img class={`foto foto--real foto--${forma} ${cls}`} src={src} alt={alt ?? etiqueta} width={ancho} height={alto} loading="lazy" decoding="async" />
+{imagen ? (
+  <img
+    class={`foto foto--real foto--${forma} ${cls}`}
+    src={imagen.src}
+    srcset={imagen.srcset}
+    sizes={sizes}
+    alt={altImagen}
+    width={imagen.ancho}
+    height={imagen.alto}
+    style={`object-position: ${imagen.posicion}`}
+    loading={carga}
+    fetchpriority={prioridad ? 'high' : undefined}
+    decoding="async"
+  />
+) : src ? (
+  <img class={`foto foto--real foto--${forma} ${cls}`} src={src} alt={alt ?? etiqueta} width={ancho} height={alto} loading={carga} decoding="async" />
 ) : (
   <div class={`foto foto--${forma} ${cls}`} role="img" aria-label={`${t.foto.espacio}: ${etiqueta}`}>
     <svg class="foto__icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.2" d="M4 7h3l1.5-2h7L17 7h3v12H4z"/><circle cx="12" cy="13" r="3.5" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>

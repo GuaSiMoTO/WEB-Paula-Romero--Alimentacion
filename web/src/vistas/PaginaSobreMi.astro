@@ -11,14 +11,15 @@ import { datosSite } from '../i18n/datos';
 const idioma = idiomaDe(Astro.currentLocale);
 const t = textos(idioma);
 const p = t.paginas.sobreMi;
-const s = datosSite(idioma).sobreMi;
+const site = datosSite(idioma);
+const s = site.sobreMi;
 ---
 <BaseLayout title={p.titulo} description={p.descripcion}>
   <PageHeader kicker={p.kicker} titulo={s.titulo} lead={s.texto[0]} />
 
   <section class="section sobre" aria-labelledby="historia-titulo">
     <div class="wrap sobre__grid">
-      <Foto etiqueta={t.sobreMi.foto} class="sobre__foto" />
+      <Foto etiqueta={t.sobreMi.foto} class="sobre__foto" imagen={site.fotos?.retrato} sizes="(min-width: 980px) 40vw, 100vw" prioridad />
       <div class="sobre__copy">
         <h2 id="historia-titulo" class="section__title">{p.historia}</h2>
         {s.historia.map((h) => <p>{h}</p>)}
@@ -57,8 +58,8 @@ const s = datosSite(idioma).sobreMi;
         <p class="nota-pendiente">{p.verificables}</p>
       </div>
       <div class="galeria galeria--2">
-        <Foto etiqueta={p.fotoPiscina} />
-        <Foto etiqueta={p.fotoEquipo} />
+        <Foto etiqueta={p.fotoPiscina} imagen={site.fotos?.sobreMiPiscina} />
+        <Foto etiqueta={p.fotoEquipo} imagen={site.fotos?.sobreMiEquipo} />
       </div>
     </div>
   </section>

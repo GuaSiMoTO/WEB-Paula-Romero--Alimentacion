@@ -26,10 +26,10 @@ const [linea1, linea2] = site.eslogan;
     </div>
 
     <div class="hero__media bento">
-      <Foto etiqueta={t.hero.fotoPiscina} class="bento__a" />
+      <Foto etiqueta={t.hero.fotoAccion} class="bento__a" imagen={site.fotos?.inicioAccion} sizes="(min-width: 980px) 25vw, 50vw" prioridad />
       <ul class="sr-only" aria-label={t.hero.pilares}><li>{t.hero.cien} {t.hero.online}</li><li>{t.hero.aTuRitmo}</li></ul>
       <div class="bento__tile bento__tile--sage bento__s" aria-hidden="true"><strong>{t.hero.cien}</strong><span class="bento__label">{t.hero.online}</span></div>
-      <Foto etiqueta={t.hero.fotoCocina} class="bento__b" />
+      <Foto etiqueta={t.hero.fotoCocina} class="bento__b" imagen={site.fotos?.inicioCocina} sizes="(min-width: 980px) 25vw, 50vw" />
       <div class="bento__tile bento__tile--ink bento__r" aria-hidden="true"><Star class="bento__star" /><span class="bento__label">{t.hero.aTuRitmo}</span></div>
     </div>
   </div>
