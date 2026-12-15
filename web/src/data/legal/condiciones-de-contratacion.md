@@ -17,7 +17,7 @@ Asesoramiento nutricional online en tres modalidades:
 
 - **Rutina:** incluye la guía de batch cooking. No es un plan personalizado ni adaptado al estilo de vida de cada persona. Se paga cada 6 semanas, el día de la revisión, y ese día se actualiza el menú.
 - **Esencial:** incluye recetas, lista de la compra, acceso a la app Stenfit, guía básica de inicio y guía de batch cooking.
-- **Completo:** incluye lo mismo que el Esencial, más la tabla de conversiones y una asistencia gratuita a Move Space.
+- **Completo:** incluye lo mismo que el Esencial, más la tabla de conversiones y asistencia gratuita a un Move Space al mes.
 
 ## Contratación y pago
 

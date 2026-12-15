@@ -12,7 +12,7 @@
     {"label": "Getting-started guide", "rutina": "No", "esencial": "Sí", "completo": "Sí"},
     {"label": "Batch cooking guide", "rutina": "Sí", "esencial": "Sí", "completo": "Sí"},
     {"label": "Conversion chart", "rutina": "No", "esencial": "No", "completo": "Sí"},
-    {"label": "One free Move Space session", "rutina": "No", "esencial": "No", "completo": "Sí"}
+    {"label": "Free entry to one Move Space session a month", "rutina": "No", "esencial": "No", "completo": "Sí"}
   ],
   "condiciones": {
     "compromisoMeses": 3,

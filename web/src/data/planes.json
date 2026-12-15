@@ -12,7 +12,7 @@
     {"label": "Guía básica de inicio", "rutina": "No", "esencial": "Sí", "completo": "Sí"},
     {"label": "Guía de batch cooking", "rutina": "Sí", "esencial": "Sí", "completo": "Sí"},
     {"label": "Tabla de conversiones", "rutina": "No", "esencial": "No", "completo": "Sí"},
-    {"label": "Una asistencia gratuita a Move Space", "rutina": "No", "esencial": "No", "completo": "Sí"}
+    {"label": "Asistencia gratuita a un Move Space al mes", "rutina": "No", "esencial": "No", "completo": "Sí"}
   ],
   "condiciones": {
     "compromisoMeses": 3,

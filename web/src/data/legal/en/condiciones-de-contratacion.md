@@ -18,7 +18,7 @@ Online nutrition coaching in three formats:
 
 - **Routine:** includes the batch cooking guide. It is not a personalised plan and is not tailored to each person’s lifestyle. It is paid every 6 weeks, on the day of the check-in, and the menu is updated that day.
 - **Essential:** includes recipes, a shopping list, access to the Stenfit app, the getting-started guide and the batch cooking guide.
-- **Complete:** includes everything in Essential, plus the conversion chart and one free Move Space session.
+- **Complete:** includes everything in Essential, plus the conversion chart and free entry to one Move Space session a month.
 
 ## Sign-up and payment
 
