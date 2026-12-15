@@ -16,7 +16,7 @@ const config = {
   idioma,
   numero: datosSite(idioma).whatsapp.numero,
   planes: datosPlanes(idioma),
-  t: { ...textosResultado, porMes: t.planes.porMes },
+  t: { ...textosResultado, porMes: t.planes.porMes, porSemanas: t.planes.porSemanas },
 };
 ---
 <section id="encuentra-tu-plan" class="section quiz-section" aria-labelledby="quiz-titulo">
@@ -134,9 +134,10 @@ const config = {
 
       $('[data-res-kicker]').textContent = plan ? t.recomendado : t.hablemos;
       $('[data-res-title]').textContent = plan ? rellenar(t.planNombre, { nombre: plan.nombre }) : t.ambos;
+      const per = (p: Planes['planes'][number]) => (p.semanas ? rellenar(t.porSemanas, { n: p.semanas }) : t.porMes);
       $('[data-res-precio]').innerHTML = plan
-        ? `<span class="precio__num">${euros(plan.precio, idioma)}</span><span class="precio__per">${t.porMes}</span>`
-        : `<span class="precio__per">${data.planes.map((p) => `${p.nombre} ${euros(p.precio, idioma)}${t.porMes}`).join(' · ')}</span>`;
+        ? `<span class="precio__num">${euros(plan.precio, idioma)}</span><span class="precio__per">${per(plan)}</span>`
+        : `<span class="precio__per">${data.planes.map((p) => `${p.nombre} ${euros(p.precio, idioma)}${per(p)}`).join(' · ')}</span>`;
       $('[data-res-motivos]').innerHTML = res.motivos.map((m) => `<li>${m}</li>`).join('');
       $('[data-res-incluye]').innerHTML = plan
         ? data.prestaciones

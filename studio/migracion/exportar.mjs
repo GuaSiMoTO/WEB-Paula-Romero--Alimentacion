@@ -341,7 +341,7 @@ function unicos(carpeta, sufijo) {
       precio: p.precio,
       lema: p.lema,
       ...(p.nota && {nota: p.nota}),
-      revisiones: p.revisiones,
+      ...(p.semanas && {semanas: p.semanas}),
       destacado: p.destacado ?? false,
     }
   }

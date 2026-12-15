@@ -11,7 +11,8 @@ export interface Plan {
   lema: string;
   /** Aviso corto bajo el lema (p. ej., que el plan Rutina no es personalizado). */
   nota?: string;
-  revisiones: number;
+  /** Si se paga cada N semanas en lugar de cada mes (plan Rutina). */
+  semanas?: number;
   destacado?: boolean;
 }
 /** Una fila de la comparativa: «Sí», «No» o un número por plan. */

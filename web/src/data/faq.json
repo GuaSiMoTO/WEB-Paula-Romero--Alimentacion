@@ -5,7 +5,7 @@
   },
   {
     "q": "¿Qué incluye cada plan?",
-    "a": "Hay tres planes. Rutina (29 €/mes): un menú de 6 semanas, no personalizado y con cantidades orientativas, más la guía de batch cooking; no incluye revisiones. Esencial (50 €/mes): menú personalizado mensual, recetas, lista de la compra, acceso a Stenfit, una revisión al mes, guía básica de inicio y guía de batch cooking. Completo (60 €/mes): todo lo del Esencial con dos revisiones al mes, más la tabla de conversiones y una participación gratuita al mes en Move Space."
+    "a": "Hay tres planes. Rutina (29 € cada 6 semanas): un menú no personalizado, con cantidades orientativas, que se actualiza en la revisión de cada 6 semanas, más la guía de batch cooking. Esencial (50 €/mes): menú personalizado mensual, recetas, lista de la compra, acceso a Stenfit, una revisión al mes, guía básica de inicio y guía de batch cooking. Completo (65 €/mes): todo lo del Esencial con dos revisiones al mes, más la tabla de conversiones y una asistencia gratuita a Move Space."
   },
   {
     "q": "¿Cómo recibo mis menús y recetas?",
@@ -21,6 +21,6 @@
   },
   {
     "q": "¿Cómo se contrata, paga, renueva o cancela el servicio?",
-    "a": "Me escribes por WhatsApp o el formulario y te confirmo plaza y condiciones antes de empezar. Hay un compromiso inicial de tres meses, el primer pago es trimestral y se abona un depósito de 20 €. Las condiciones de renovación y cancelación se detallarán aquí (pendiente de confirmar)."
+    "a": "Me escribes por WhatsApp o el formulario y te confirmo plaza y condiciones antes de empezar. En los planes Esencial y Completo hay un compromiso inicial de tres meses y el primer pago es trimestral; el plan Rutina se paga cada 6 semanas, el día de la revisión. Se abona un depósito de 20 €. Las condiciones de renovación y cancelación se detallarán aquí (pendiente de confirmar)."
   }
 ]

@@ -77,7 +77,7 @@ export async function cargarUnicos() {
       precio: es[id].precio,
       lema: p[id]?.lema ?? es[id].lema,
       ...((p[id]?.nota ?? es[id].nota) && { nota: p[id]?.nota ?? es[id].nota }),
-      revisiones: es[id].revisiones ?? 0,
+      ...(es[id].semanas && { semanas: es[id].semanas }),
       ...(es[id].destacado && { destacado: true }),
     });
     return {

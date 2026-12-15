@@ -65,7 +65,7 @@ Paula Romero ofrece asesoramiento nutricional 100 % online, personalizado y con 
 | Área | Qué hace |
 | --- | --- |
 | **Asistente «Encuentra tu plan»** | Cuatro preguntas que recomiendan el plan Rutina, Esencial o Completo, explican el motivo y abren WhatsApp con el plan ya escrito. No pide datos de salud ni guarda respuestas. |
-| **Planes** | Comparativa Rutina (29 €/mes), Esencial (50 €/mes) y Completo (60 €/mes), con el coste del primer trimestre, el depósito y las condiciones antes de contratar. |
+| **Planes** | Comparativa Rutina (29 € cada 6 semanas), Esencial (50 €/mes) y Completo (65 €/mes), con el coste del primer trimestre, el depósito y las condiciones antes de contratar. |
 | **WhatsApp contextual** | Botón flotante y botones con mensajes predefinidos según el plan, el recurso o la edición de Move Space. |
 | **Recursos digitales** | Catálogo con filtro: los gratuitos se descargan directamente y los de pago se solicitan por WhatsApp (sin carrito ni pasarela). |
 | **Recetas** | Listado filtrable y una página por receta con ingredientes, pasos, versión imprimible y datos estructurados `Recipe`. |

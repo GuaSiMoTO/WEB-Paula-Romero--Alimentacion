@@ -10,20 +10,20 @@ revisado: false
 
 Online nutrition coaching in three formats:
 
-| Plan | Monthly price | Menu | Check-ins per month |
+| Plan | Price | Menu | Check-ins |
 | --- | --- | --- | --- |
-| Routine | €29 | 6 weeks, not personalised, with guideline quantities | Not included |
-| Essential | €50 | Personalised, monthly | 1 |
-| Complete | €60 | Personalised, monthly | 2 |
+| Routine | €29 every 6 weeks | Not personalised, with guideline quantities | Every 6 weeks, with a new menu |
+| Essential | €50 a month | Personalised, monthly | 1 a month |
+| Complete | €65 a month | Personalised, monthly | 2 a month |
 
-- **Routine:** includes the batch cooking guide. It is not a personalised plan and is not tailored to each person’s lifestyle.
+- **Routine:** includes the batch cooking guide. It is not a personalised plan and is not tailored to each person’s lifestyle. It is paid every 6 weeks, on the day of the check-in, and the menu is updated that day.
 - **Essential:** includes recipes, a shopping list, access to the Stenfit app, the getting-started guide and the batch cooking guide.
-- **Complete:** includes everything in Essential, plus the conversion chart and one free Move Space session a month.
+- **Complete:** includes everything in Essential, plus the conversion chart and one free Move Space session.
 
 ## Sign-up and payment
 
-- Initial three-month commitment.
-- The first payment covers three months.
+- Essential and Complete: initial three-month commitment; the first payment covers three months.
+- Routine: paid every 6 weeks, on the day of the check-in.
 - A €20 deposit is paid to reserve your place.
 - [Pending: how the deposit is applied to the final amount, payment dates, payment methods and taxes.]
 

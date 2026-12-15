@@ -9,20 +9,20 @@ revisado: false
 
 Asesoramiento nutricional online en tres modalidades:
 
-| Plan | Precio mensual | Menú | Revisiones al mes |
+| Plan | Precio | Menú | Revisiones |
 | --- | --- | --- | --- |
-| Rutina | 29 € | 6 semanas, no personalizado, con cantidades orientativas | No incluye |
-| Esencial | 50 € | Personalizado, mensual | 1 |
-| Completo | 60 € | Personalizado, mensual | 2 |
+| Rutina | 29 € cada 6 semanas | No personalizado, con cantidades orientativas | Cada 6 semanas, con menú nuevo |
+| Esencial | 50 € al mes | Personalizado, mensual | 1 al mes |
+| Completo | 65 € al mes | Personalizado, mensual | 2 al mes |
 
-- **Rutina:** incluye la guía de batch cooking. No es un plan personalizado ni adaptado al estilo de vida de cada persona.
+- **Rutina:** incluye la guía de batch cooking. No es un plan personalizado ni adaptado al estilo de vida de cada persona. Se paga cada 6 semanas, el día de la revisión, y ese día se actualiza el menú.
 - **Esencial:** incluye recetas, lista de la compra, acceso a la app Stenfit, guía básica de inicio y guía de batch cooking.
-- **Completo:** incluye lo mismo que el Esencial, más la tabla de conversiones y una participación gratuita al mes en Move Space.
+- **Completo:** incluye lo mismo que el Esencial, más la tabla de conversiones y una asistencia gratuita a Move Space.
 
 ## Contratación y pago
 
-- Compromiso inicial de tres meses.
-- El primer pago es trimestral.
+- Esencial y Completo: compromiso inicial de tres meses; el primer pago es trimestral.
+- Rutina: se paga cada 6 semanas, el día de la revisión.
 - Se abona un depósito de 20 € para reservar la plaza.
 - [Pendiente: cómo se aplica el depósito al importe final, fechas de abono, medios de pago e impuestos.]
 

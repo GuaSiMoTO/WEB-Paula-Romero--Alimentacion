@@ -22,7 +22,8 @@ const plan = (name: string, title: string) =>
       defineField({name: 'nombre', title: 'Nombre', type: 'string', validation: (r) => r.required()}),
       defineField({
         name: 'precio',
-        title: 'Precio mensual (€)',
+        title: 'Precio (€)',
+        description: 'Por mes, o por periodo si se rellena «Se paga cada… (semanas)».',
         type: 'number',
         hidden: soloEnEspanol,
         validation: (r) => [obligatorioEnEspanol(r), r.positive()],
@@ -36,12 +37,12 @@ const plan = (name: string, title: string) =>
         rows: 2,
       }),
       defineField({
-        name: 'revisiones',
-        title: 'Revisiones al mes',
+        name: 'semanas',
+        title: 'Se paga cada… (semanas)',
+        description: 'Déjalo vacío si se paga cada mes. En el plan Rutina, 6.',
         type: 'number',
         hidden: soloEnEspanol,
-        description: '0 si el plan no incluye revisiones.',
-        validation: (r) => [obligatorioEnEspanol(r), r.integer().min(0)],
+        validation: (r) => r.integer().positive(),
       }),
       defineField({
         name: 'destacado',

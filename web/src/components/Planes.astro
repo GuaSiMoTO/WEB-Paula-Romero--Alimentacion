@@ -2,9 +2,9 @@
 import { buildWaLink, mensajesDe } from '../lib/whatsapp';
 import { idiomaDe, ruta } from '../i18n/rutas';
 import { enlaceLegal } from '../i18n/contenido';
-import { euros as eurosDe, textos } from '../i18n/ui';
+import { euros as eurosDe, rellenar, textos } from '../i18n/ui';
 import { datosPlanes, datosSite } from '../i18n/datos';
-import { valorPrestacion } from '../lib/planes';
+import { valorPrestacion, type Plan } from '../lib/planes';
 
 const idioma = idiomaDe(Astro.currentLocale);
 const t = textos(idioma);
@@ -14,6 +14,12 @@ const wa = (nombre: string) => buildWaLink(site.whatsapp.numero, mensajesDe(idio
 // En los datos, «Sí» y «No» son marcas fijas; aquí se muestran en el idioma de la página.
 const valor = (v: string) => (v === 'Sí' ? t.planes.si : v === 'No' ? t.planes.no : v);
 const euros = (n: number) => eurosDe(n, idioma);
+const porPeriodo = (p: Plan) => (p.semanas ? rellenar(t.planes.porSemanas, { n: p.semanas }) : t.planes.porMes);
+// Primer pago: el plan Rutina paga un periodo de N semanas; los mensuales, el compromiso inicial.
+const primerPago = (p: Plan) =>
+  p.semanas
+    ? `${euros(p.precio)} (${rellenar(t.planes.periodoSemanas, { n: p.semanas })})`
+    : `${euros(p.precio * condiciones.compromisoMeses)} (${rellenar(t.planes.periodoMeses, { n: condiciones.compromisoMeses })})`;
 const condicionesUrl = await enlaceLegal('condiciones-de-contratacion', idioma);
 ---
 <section id="planes" class="section planes" aria-labelledby="planes-titulo">
@@ -30,7 +36,7 @@ const condicionesUrl = await enlaceLegal('condiciones-de-contratacion', idioma);
           {p.destacado && <p class="plan-card__badge">{t.planes.badge}</p>}
           <h3 id={`plan-${p.id}`} class="plan-card__nombre">{p.nombre}</h3>
           <p class="plan-card__lema">{p.lema}</p>
-          <p class="precio"><span class="precio__num">{euros(p.precio)}</span><span class="precio__per">{t.planes.porMes}</span></p>
+          <p class="precio"><span class="precio__num">{euros(p.precio)}</span><span class="precio__per">{porPeriodo(p)}</span></p>
           <ul class="plan-card__list">
             {prestaciones.map((f) => {
               const v = valorPrestacion(f, p.id);
@@ -59,7 +65,7 @@ const condicionesUrl = await enlaceLegal('condiciones-de-contratacion', idioma);
           <thead><tr><th scope="col">{t.planes.colPlan}</th><th scope="col">{t.planes.colPrimerPago}</th><th scope="col">{t.planes.colDeposito}</th></tr></thead>
           <tbody>
             {planes.map((p) => (
-              <tr><th scope="row">{p.nombre}</th><td>{euros(p.precio * condiciones.compromisoMeses)}</td><td>{euros(condiciones.deposito)}</td></tr>
+              <tr><th scope="row">{p.nombre}</th><td>{primerPago(p)}</td><td>{euros(condiciones.deposito)}</td></tr>
             ))}
           </tbody>
         </table>

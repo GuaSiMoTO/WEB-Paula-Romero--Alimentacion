@@ -1,45 +1,25 @@
 {
   "planes": [
-    {
-      "id": "rutina",
-      "nombre": "Routine",
-      "precio": 29,
-      "lema": "A guideline menu to build a routine",
-      "nota": "This is not a personalised plan. If you want one tailored to your lifestyle, choose Essential or Complete.",
-      "revisiones": 0
-    },
-    {
-      "id": "esencial",
-      "nombre": "Essential",
-      "precio": 50,
-      "lema": "Independence with clear guidance",
-      "revisiones": 1
-    },
-    {
-      "id": "completo",
-      "nombre": "Complete",
-      "precio": 60,
-      "lema": "The closest support",
-      "revisiones": 2,
-      "destacado": true
-    }
+    {"id": "rutina", "nombre": "Routine", "precio": 29, "semanas": 6, "lema": "A guideline menu to build a routine", "nota": "This is not a personalised plan. It is paid every 6 weeks, on the day of your check-in, and your menu is updated that day. If you want a plan tailored to your lifestyle, choose Essential or Complete."},
+    {"id": "esencial", "nombre": "Essential", "precio": 50, "lema": "Independence with clear guidance"},
+    {"id": "completo", "nombre": "Complete", "precio": 65, "lema": "The closest support", "destacado": true}
   ],
   "prestaciones": [
-    { "label": "Menu", "rutina": "6 weeks, with guideline quantities", "esencial": "personalised, every month", "completo": "personalised, every month" },
-    { "label": "Recipes and shopping list", "rutina": "No", "esencial": "Sí", "completo": "Sí" },
-    { "label": "Access to Stenfit", "rutina": "No", "esencial": "Sí", "completo": "Sí" },
-    { "label": "Monthly check-ins", "rutina": "No", "esencial": "1", "completo": "2" },
-    { "label": "Getting-started guide", "rutina": "No", "esencial": "Sí", "completo": "Sí" },
-    { "label": "Batch cooking guide", "rutina": "Sí", "esencial": "Sí", "completo": "Sí" },
-    { "label": "Conversion chart", "rutina": "No", "esencial": "No", "completo": "Sí" },
-    { "label": "One free Move Space session a month", "rutina": "No", "esencial": "No", "completo": "Sí" }
+    {"label": "Menu", "rutina": "6 weeks, not personalised, with guideline quantities", "esencial": "personalised, every month", "completo": "personalised, every month"},
+    {"label": "Recipes and shopping list", "rutina": "No", "esencial": "Sí", "completo": "Sí"},
+    {"label": "Access to Stenfit", "rutina": "No", "esencial": "Sí", "completo": "Sí"},
+    {"label": "Check-ins", "rutina": "every 6 weeks, with a new menu", "esencial": "1 a month", "completo": "2 a month"},
+    {"label": "Getting-started guide", "rutina": "No", "esencial": "Sí", "completo": "Sí"},
+    {"label": "Batch cooking guide", "rutina": "Sí", "esencial": "Sí", "completo": "Sí"},
+    {"label": "Conversion chart", "rutina": "No", "esencial": "No", "completo": "Sí"},
+    {"label": "One free Move Space session", "rutina": "No", "esencial": "No", "completo": "Sí"}
   ],
   "condiciones": {
     "compromisoMeses": 3,
     "deposito": 20,
     "texto": [
-      "Initial three-month commitment.",
-      "The first payment covers three months.",
+      "Essential and Complete: initial three-month commitment and first payment covering three months.",
+      "Routine: paid every 6 weeks, on the day of your check-in.",
       "Place reservation deposit: €20."
     ],
     "pendiente": "To be confirmed: how the deposit is applied to the final amount, payment dates, renewal, cancellation and taxes."

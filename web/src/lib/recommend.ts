@@ -2,7 +2,7 @@
  * Lógica del asistente «Encuentra tu plan».
  * Reglas: Completo = dos revisiones al mes o seguimiento cercano; Esencial = una
  * revisión al mes o autonomía con un plan personalizado; Rutina = quien busca un
- * menú orientativo para empezar, sin plan personalizado ni revisiones. Si hay
+ * menú orientativo, no personalizado, que se renueva cada 6 semanas. Si hay
  * dudas, se ofrece contacto directo.
  * No hace diagnósticos ni pide datos de salud, y no guarda respuestas.
  */
@@ -41,7 +41,7 @@ const TEXTOS = {
     unaRevision: 'Con una revisión al mes tienes el seguimiento que buscas.',
     autonomia: 'Te organizas bien con una guía clara y avanzas con autonomía.',
     adaptado: 'Buscas un plan adaptado a tu vida.',
-    orientativo: 'Buscas un menú orientativo para empezar, sin plan personalizado ni revisiones.',
+    orientativo: 'Buscas un menú orientativo para empezar, sin plan personalizado; se renueva cada 6 semanas.',
     indeciso: 'Más de un plan puede encajar contigo. Lo mejor es que lo hablemos y te ayudo a elegir.',
     planes: { rutina: 'Rutina', esencial: 'Esencial', completo: 'Completo' },
     miObjetivo: (o: string) => ` Mi objetivo es ${o}.`,
@@ -62,7 +62,7 @@ const TEXTOS = {
     unaRevision: 'One check-in a month gives you the follow-up you’re looking for.',
     autonomia: 'You do well with clear guidance and make progress independently.',
     adaptado: 'You want a plan tailored to your life.',
-    orientativo: 'You want a guideline menu to get started, without a personalised plan or check-ins.',
+    orientativo: 'You want a guideline menu to get started, without a personalised plan; it is renewed every 6 weeks.',
     indeciso: 'More than one plan could suit you. It’s best if we talk it through and I’ll help you choose.',
     planes: { rutina: 'Routine', esencial: 'Essential', completo: 'Complete' },
     miObjetivo: (o: string) => ` My goal is to ${o}.`,
@@ -83,7 +83,7 @@ export function recomendar(r: Respuestas, idioma: Idioma = 'es'): Resultado {
   if (r.acompanamiento === 'cercano') completo.push(t.cercano);
   if (completo.length > 0) return { plan: 'completo', motivos: completo };
 
-  // El plan Rutina no tiene revisiones: quien pide una al mes va al Esencial.
+  // El plan Rutina se revisa cada 6 semanas: quien pide una revisión al mes va al Esencial.
   const orientativo = r.personalizado === 'orientativo';
   const esencial: string[] = [];
   if (r.revisiones === '1') esencial.push(t.unaRevision);

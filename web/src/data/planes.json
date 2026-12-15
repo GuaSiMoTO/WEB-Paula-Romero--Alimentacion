@@ -1,45 +1,25 @@
 {
   "planes": [
-    {
-      "id": "rutina",
-      "nombre": "Rutina",
-      "precio": 29,
-      "lema": "Un menú orientativo para coger rutina",
-      "nota": "No es un plan personalizado. Si quieres uno adaptado a tu estilo de vida, elige Esencial o Completo.",
-      "revisiones": 0
-    },
-    {
-      "id": "esencial",
-      "nombre": "Esencial",
-      "precio": 50,
-      "lema": "Autonomía con una guía clara",
-      "revisiones": 1
-    },
-    {
-      "id": "completo",
-      "nombre": "Completo",
-      "precio": 60,
-      "lema": "El acompañamiento más cercano",
-      "revisiones": 2,
-      "destacado": true
-    }
+    {"id": "rutina", "nombre": "Rutina", "precio": 29, "semanas": 6, "lema": "Un menú orientativo para coger rutina", "nota": "No es un plan personalizado. Se paga cada 6 semanas, el día de la revisión, y ese día se actualiza el menú. Si quieres un plan adaptado a tu estilo de vida, elige Esencial o Completo."},
+    {"id": "esencial", "nombre": "Esencial", "precio": 50, "lema": "Autonomía con una guía clara"},
+    {"id": "completo", "nombre": "Completo", "precio": 65, "lema": "El acompañamiento más cercano", "destacado": true}
   ],
   "prestaciones": [
-    { "label": "Menú", "rutina": "6 semanas, con cantidades orientativas", "esencial": "personalizado, cada mes", "completo": "personalizado, cada mes" },
-    { "label": "Recetas y lista de la compra", "rutina": "No", "esencial": "Sí", "completo": "Sí" },
-    { "label": "Acceso a Stenfit", "rutina": "No", "esencial": "Sí", "completo": "Sí" },
-    { "label": "Revisiones mensuales", "rutina": "No", "esencial": "1", "completo": "2" },
-    { "label": "Guía básica de inicio", "rutina": "No", "esencial": "Sí", "completo": "Sí" },
-    { "label": "Guía de batch cooking", "rutina": "Sí", "esencial": "Sí", "completo": "Sí" },
-    { "label": "Tabla de conversiones", "rutina": "No", "esencial": "No", "completo": "Sí" },
-    { "label": "Una participación gratuita al mes en Move Space", "rutina": "No", "esencial": "No", "completo": "Sí" }
+    {"label": "Menú", "rutina": "6 semanas, no personalizado, con cantidades orientativas", "esencial": "personalizado, cada mes", "completo": "personalizado, cada mes"},
+    {"label": "Recetas y lista de la compra", "rutina": "No", "esencial": "Sí", "completo": "Sí"},
+    {"label": "Acceso a Stenfit", "rutina": "No", "esencial": "Sí", "completo": "Sí"},
+    {"label": "Revisiones", "rutina": "cada 6 semanas, con menú nuevo", "esencial": "1 al mes", "completo": "2 al mes"},
+    {"label": "Guía básica de inicio", "rutina": "No", "esencial": "Sí", "completo": "Sí"},
+    {"label": "Guía de batch cooking", "rutina": "Sí", "esencial": "Sí", "completo": "Sí"},
+    {"label": "Tabla de conversiones", "rutina": "No", "esencial": "No", "completo": "Sí"},
+    {"label": "Una asistencia gratuita a Move Space", "rutina": "No", "esencial": "No", "completo": "Sí"}
   ],
   "condiciones": {
     "compromisoMeses": 3,
     "deposito": 20,
     "texto": [
-      "Compromiso inicial de tres meses.",
-      "El primer pago es trimestral.",
+      "Esencial y Completo: compromiso inicial de tres meses y primer pago trimestral.",
+      "Rutina: se paga cada 6 semanas, el día de la revisión.",
       "Depósito de reserva de plaza: 20 €."
     ],
     "pendiente": "Pendiente de confirmar: cómo se aplica el depósito al importe final, fechas de abono, renovación, cancelación e impuestos."
