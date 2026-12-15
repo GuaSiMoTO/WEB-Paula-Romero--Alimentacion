@@ -7,7 +7,7 @@
   "prestaciones": [
     {"label": "Menu", "rutina": "6 weeks, not personalised, with guideline quantities", "esencial": "personalised, every month", "completo": "personalised, every month"},
     {"label": "Recipes and shopping list", "rutina": "No", "esencial": "Sí", "completo": "Sí"},
-    {"label": "Access to Stenfit", "rutina": "No", "esencial": "Sí", "completo": "Sí"},
+    {"label": "Access to Stenfit", "rutina": "Sí", "esencial": "Sí", "completo": "Sí"},
     {"label": "Check-ins", "rutina": "every 6 weeks, with a new menu", "esencial": "1 a month", "completo": "2 a month"},
     {"label": "Getting-started guide", "rutina": "No", "esencial": "Sí", "completo": "Sí"},
     {"label": "Batch cooking guide", "rutina": "Sí", "esencial": "Sí", "completo": "Sí"},

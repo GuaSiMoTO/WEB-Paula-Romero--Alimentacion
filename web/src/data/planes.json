@@ -7,7 +7,7 @@
   "prestaciones": [
     {"label": "Menú", "rutina": "6 semanas, no personalizado, con cantidades orientativas", "esencial": "personalizado, cada mes", "completo": "personalizado, cada mes"},
     {"label": "Recetas y lista de la compra", "rutina": "No", "esencial": "Sí", "completo": "Sí"},
-    {"label": "Acceso a Stenfit", "rutina": "No", "esencial": "Sí", "completo": "Sí"},
+    {"label": "Acceso a Stenfit", "rutina": "Sí", "esencial": "Sí", "completo": "Sí"},
     {"label": "Revisiones", "rutina": "cada 6 semanas, con menú nuevo", "esencial": "1 al mes", "completo": "2 al mes"},
     {"label": "Guía básica de inicio", "rutina": "No", "esencial": "Sí", "completo": "Sí"},
     {"label": "Guía de batch cooking", "rutina": "Sí", "esencial": "Sí", "completo": "Sí"},
