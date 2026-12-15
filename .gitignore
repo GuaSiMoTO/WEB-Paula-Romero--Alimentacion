@@ -24,7 +24,7 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 .idea/
-data/
+/data/
 
 # Skills de agentes de IA (instalación local, no forman parte de la web)
 .agents/

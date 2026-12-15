@@ -79,6 +79,7 @@ const config = {
   import { euros, rellenar } from '../i18n/formato';
   import type { Idioma } from '../i18n/rutas';
   import type { Planes } from '../i18n/datos';
+  import { valorPrestacion } from '../lib/planes';
 
   interface Config {
     idioma: Idioma;
@@ -119,8 +120,8 @@ const config = {
       const fd = new FormData(form);
       return {
         objetivo: (fd.get('objetivo') as Respuestas['objetivo']) ?? undefined,
+        personalizado: (fd.get('personalizado') as Respuestas['personalizado']) ?? undefined,
         revisiones: (fd.get('revisiones') as Respuestas['revisiones']) ?? undefined,
-        grupo: (fd.get('grupo') as Respuestas['grupo']) ?? undefined,
         acompanamiento: (fd.get('acompanamiento') as Respuestas['acompanamiento']) ?? undefined,
       };
     };
@@ -139,9 +140,9 @@ const config = {
       $('[data-res-motivos]').innerHTML = res.motivos.map((m) => `<li>${m}</li>`).join('');
       $('[data-res-incluye]').innerHTML = plan
         ? data.prestaciones
-            .filter((f) => (plan.id === 'premium' ? f.premium : f.basico) !== 'No')
+            .filter((f) => valorPrestacion(f, plan.id) !== 'No')
             .map((f) => {
-              const v = plan.id === 'premium' ? f.premium : f.basico;
+              const v = valorPrestacion(f, plan.id);
               return `<li>${f.label}${v !== 'Sí' ? `: ${v}` : ''}</li>`;
             })
             .join('')

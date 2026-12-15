@@ -1,0 +1,93 @@
+{
+  "marca": "Paula Romero",
+  "submarca": "Alimentación",
+  "nombreCompleto": "Paula Romero Alimentación",
+  "eslogan": ["Fuel your goals.", "Transform your habits."],
+  "heroTexto": "Eating that fits your real week: your schedule, your training and what you want to achieve.",
+  "descripcionSeo": "Online nutrition coaching, personalised and with ongoing support. Plans that adapt to your schedule, preferences, activity level and sport.",
+  "ctaPrincipal": "Start your change",
+  "whatsapp": {
+    "numero": "34682662311",
+    "mensajeGeneral": "Hi Paula, I’ve seen your website and I’d like some information about your coaching."
+  },
+  "instagram": { "usuario": "@paularomero.alimentacion", "url": "https://www.instagram.com/paularomero.alimentacion?evlk=OXNyMDFyZjZ0YjN3" },
+  "email": "hola@paularomeroalimentacion.es",
+  "pieFrase": "Online coaching. I answer every message myself.",
+  "nav": [
+    { "label": "About me", "href": "/en/about/" },
+    { "label": "Coaching", "href": "/en/coaching/" },
+    { "label": "Find your plan", "href": "/en/find-your-plan/" },
+    { "label": "Resources", "href": "/en/resources/" },
+    { "label": "Recipes", "href": "/en/recipes/" },
+    { "label": "Move Space", "href": "/en/move-space/" },
+    { "label": "Contact", "href": "/en/contact/" }
+  ],
+  "pilares": [
+    { "titulo": "100% online", "texto": "Wherever you are. The whole process is remote and fits around your diary." },
+    { "titulo": "Personalised", "texto": "Your plan starts from your schedule, preferences, activity level and the sports you do." },
+    { "titulo": "Ongoing support", "texto": "Regular check-ins and direct contact on WhatsApp throughout the process." }
+  ],
+  "objetivos": [
+    { "titulo": "Improve your habits", "texto": "Sustainable changes, no restrictive diets." },
+    { "titulo": "Organise your eating", "texto": "Menus, recipes and a shopping list so eating well is easy." },
+    { "titulo": "Body composition", "texto": "Gradual, realistic work tailored to where you’re starting from." },
+    { "titulo": "Your training", "texto": "A plan that fits what you train and your day-to-day life." }
+  ],
+  "sobreMi": {
+    "titulo": "Hi, I’m Paula",
+    "texto": [
+      "My relationship with sport began in the water: first as a swimmer and then as a coach. That’s where I learned that big changes are built on small, consistent habits.",
+      "Today I support people who want to eat better without giving up their life: with nutrition education, realistic planning and a lot of closeness."
+    ],
+    "historia": [
+      "[Provisional text] Paula’s story will go here, told in the first person: how she came to nutrition, what drove her to it and what sets her apart.",
+      "For years the water was my everyday life. As a swimmer I learned what consistency means; as a coach, that every person needs their own path."
+    ],
+    "filosofia": [
+      { "titulo": "No restrictive diets", "texto": "Eating well shouldn’t feel like a punishment. We work with what you enjoy and with your real life." },
+      { "titulo": "Education, not dependence", "texto": "My goal is for you to understand why you eat what you eat, so you can make your own decisions." },
+      { "titulo": "Habits that stick", "texto": "Small changes you can sustain over time, with no promises of quick results." }
+    ],
+    "credenciales": [
+      "[Pending] Main qualification and institution",
+      "[Pending] Additional training",
+      "[Pending] Professional registration number, if applicable"
+    ],
+    "pendiente": "Provisional text · biography, training and verifiable credentials pending."
+  },
+  "momentos": [
+    { "titulo": "Before we start", "pasos": [
+      { "titulo": "First contact", "texto": "You message me on WhatsApp or through the form and we clear up any questions." },
+      { "titulo": "Initial assessment", "texto": "I get to know your goals, schedule, preferences, activity level and sports." }
+    ] },
+    { "titulo": "Your plan", "pasos": [
+      { "titulo": "Personalised planning", "texto": "I design your plan around your routine and what you want to achieve." },
+      { "titulo": "Access to Stenfit", "texto": "That’s where you get your menus, recipes and shopping list." }
+    ] },
+    { "titulo": "Follow-up", "pasos": [
+      { "titulo": "Tracking", "texto": "Logging of weight, measurements and photos where appropriate." },
+      { "titulo": "Check-ins and adjustments", "texto": "One or two check-ins a month depending on your plan, with contact on WhatsApp." }
+    ] }
+  ],
+  "adaptacion": [
+    { "titulo": "Your routine and schedule", "texto": "Shifts, remote work, travel or unpredictable days: the plan is organised around your week." },
+    { "titulo": "Your preferences", "texto": "What you like, what you don’t and how you cook. No menus you won’t follow." },
+    { "titulo": "Your activity and your sport", "texto": "Whether or not you train regularly, the plan takes your activity level into account." },
+    { "titulo": "Your goals", "texto": "Improve your habits, get organised or work on your body composition, at your own pace." }
+  ],
+  "herramientas": [
+    { "titulo": "Stenfit", "texto": "Your personalised menus, recipes, shopping list and progress log." },
+    { "titulo": "WhatsApp", "texto": "How we talk: questions, adjustments and day-to-day support." }
+  ],
+  "moveSpace": {
+    "titulo": "Move Space",
+    "lema": "Movement, food and community",
+    "texto": "Gatherings that bring together movement, food and community, organised with partners.",
+    "puntos": [
+      { "titulo": "Movement", "texto": "Sessions led by partner professionals, for all levels." },
+      { "titulo": "Food", "texto": "Practical talks and real food: ideas you can take home to your kitchen." },
+      { "titulo": "Community", "texto": "A space to meet other people who are also looking after their habits." }
+    ],
+    "mensaje": "Hi Paula, I’d like information about the next Move Space edition."
+  }
+}

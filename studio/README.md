@@ -17,7 +17,7 @@ Panel desde el que Paula editará el contenido de la web sin tocar código. Los 
 | Recursos digitales | colección | `recursos/*.json` (el PDF se sube al panel) |
 | Ediciones de Move Space | colección | `move-space/*.json` |
 | Testimonios | colección | `testimonios/*.json` |
-| Planes y precios | documento único | `planes.json` (Básico y Premium son fijos) |
+| Planes y precios | documento único | `planes.json` (Rutina, Esencial y Completo son fijos) |
 | Preguntas frecuentes | documento único | `faq.json` |
 | Páginas → Inicio, Sobre mí, Asesoramiento, Move Space | documentos únicos | Las secciones correspondientes de `site.json` |
 | Textos legales | colección | `legal/*.md` (texto con formato y tablas) |

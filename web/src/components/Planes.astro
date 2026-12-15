@@ -4,6 +4,7 @@ import { idiomaDe, ruta } from '../i18n/rutas';
 import { enlaceLegal } from '../i18n/contenido';
 import { euros as eurosDe, textos } from '../i18n/ui';
 import { datosPlanes, datosSite } from '../i18n/datos';
+import { valorPrestacion } from '../lib/planes';
 
 const idioma = idiomaDe(Astro.currentLocale);
 const t = textos(idioma);
@@ -32,7 +33,7 @@ const condicionesUrl = await enlaceLegal('condiciones-de-contratacion', idioma);
           <p class="precio"><span class="precio__num">{euros(p.precio)}</span><span class="precio__per">{t.planes.porMes}</span></p>
           <ul class="plan-card__list">
             {prestaciones.map((f) => {
-              const v = p.id === 'premium' ? f.premium : f.basico;
+              const v = valorPrestacion(f, p.id);
               return (
                 <li class={v === 'No' ? 'is-off' : ''}>
                   <span class="plan-card__check" aria-hidden="true">{v === 'No' ? '—' : '✓'}</span>
@@ -41,6 +42,7 @@ const condicionesUrl = await enlaceLegal('condiciones-de-contratacion', idioma);
               );
             })}
           </ul>
+          {p.nota && <p class="plan-card__nota">{p.nota}</p>}
           <a class={`btn ${p.destacado ? 'btn--primary' : 'btn--ghost'} btn--block`} href={wa(p.nombre)} target="_blank" rel="noopener" data-track="whatsapp_click" data-track-origen={`plan_${p.id}`}>{t.planes.solicitar}</a>
         </article>
       ))}

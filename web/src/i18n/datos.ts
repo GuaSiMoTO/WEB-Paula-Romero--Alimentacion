@@ -13,11 +13,13 @@ import planesEn from '../data/en/planes.json';
 import faqEs from '../data/faq.json';
 import faqEn from '../data/en/faq.json';
 import type { Idioma } from './rutas';
+import type { Planes } from '../lib/planes';
+
+export type { Plan, PlanId, Planes, Prestacion } from '../lib/planes';
 import { sanityActivo } from '../sanity/cliente';
 import { cargarUnicos } from '../sanity/unicos';
 
 export type Site = typeof siteEs;
-export type Planes = typeof planesEs;
 export type Faq = typeof faqEs;
 
 const sanity = sanityActivo ? await cargarUnicos() : null;
@@ -27,7 +29,7 @@ const SITE: Record<Idioma, Site> = sanity
   : { es: siteEs, en: siteEn };
 const PLANES: Record<Idioma, Planes> = sanity
   ? { es: sanity.planes('es') as Planes, en: sanity.planes('en') as Planes }
-  : { es: planesEs, en: planesEn };
+  : { es: planesEs as Planes, en: planesEn as Planes };
 const FAQ: Record<Idioma, Faq> = sanity
   ? { es: sanity.faq('es') as Faq, en: sanity.faq('en') as Faq }
   : { es: faqEs, en: faqEn };

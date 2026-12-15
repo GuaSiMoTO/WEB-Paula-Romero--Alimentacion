@@ -7,14 +7,17 @@ revisado: false
 
 ## Servicio
 
-Asesoramiento nutricional online en dos modalidades:
+Asesoramiento nutricional online en tres modalidades:
 
-| Plan | Precio mensual | Revisiones al mes | Grupo exclusivo de WhatsApp |
+| Plan | Precio mensual | Menú | Revisiones al mes |
 | --- | --- | --- | --- |
-| Básico | 45 € | 1 | No |
-| Premium | 60 € | 2 | Sí |
+| Rutina | 29 € | 6 semanas, no personalizado, con cantidades orientativas | No incluye |
+| Esencial | 50 € | Personalizado, mensual | 1 |
+| Completo | 60 € | Personalizado, mensual | 2 |
 
-Ambos incluyen menú personalizado mensual, recetas, lista de la compra y acceso a la app Stenfit.
+- **Rutina:** incluye la guía de batch cooking. No es un plan personalizado ni adaptado al estilo de vida de cada persona.
+- **Esencial:** incluye recetas, lista de la compra, acceso a la app Stenfit, guía básica de inicio y guía de batch cooking.
+- **Completo:** incluye lo mismo que el Esencial, más la tabla de conversiones y una participación gratuita al mes en Move Space.
 
 ## Contratación y pago
 

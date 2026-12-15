@@ -1,29 +1,38 @@
 {
   "planes": [
     {
-      "id": "basico",
-      "nombre": "Básico",
-      "precio": 45,
-      "lema": "Autonomía con una guía clara",
-      "revisiones": 1,
-      "grupo": false
+      "id": "rutina",
+      "nombre": "Rutina",
+      "precio": 29,
+      "lema": "Un menú orientativo para coger rutina",
+      "nota": "No es un plan personalizado. Si quieres uno adaptado a tu estilo de vida, elige Esencial o Completo.",
+      "revisiones": 0
     },
     {
-      "id": "premium",
-      "nombre": "Premium",
+      "id": "esencial",
+      "nombre": "Esencial",
+      "precio": 50,
+      "lema": "Autonomía con una guía clara",
+      "revisiones": 1
+    },
+    {
+      "id": "completo",
+      "nombre": "Completo",
       "precio": 60,
-      "lema": "Seguimiento más cercano y comunidad",
+      "lema": "El acompañamiento más cercano",
       "revisiones": 2,
-      "grupo": true,
       "destacado": true
     }
   ],
   "prestaciones": [
-    { "label": "Menú personalizado mensual", "basico": "Sí", "premium": "Sí" },
-    { "label": "Recetas y lista de la compra", "basico": "Sí", "premium": "Sí" },
-    { "label": "Acceso a Stenfit", "basico": "Sí", "premium": "Sí" },
-    { "label": "Revisiones mensuales", "basico": "1", "premium": "2" },
-    { "label": "Grupo exclusivo de WhatsApp", "basico": "No", "premium": "Sí" }
+    { "label": "Menú", "rutina": "6 semanas, con cantidades orientativas", "esencial": "personalizado, cada mes", "completo": "personalizado, cada mes" },
+    { "label": "Recetas y lista de la compra", "rutina": "No", "esencial": "Sí", "completo": "Sí" },
+    { "label": "Acceso a Stenfit", "rutina": "No", "esencial": "Sí", "completo": "Sí" },
+    { "label": "Revisiones mensuales", "rutina": "No", "esencial": "1", "completo": "2" },
+    { "label": "Guía básica de inicio", "rutina": "No", "esencial": "Sí", "completo": "Sí" },
+    { "label": "Guía de batch cooking", "rutina": "Sí", "esencial": "Sí", "completo": "Sí" },
+    { "label": "Tabla de conversiones", "rutina": "No", "esencial": "No", "completo": "Sí" },
+    { "label": "Una participación gratuita al mes en Move Space", "rutina": "No", "esencial": "No", "completo": "Sí" }
   ],
   "condiciones": {
     "compromisoMeses": 3,
@@ -31,7 +40,7 @@
     "texto": [
       "Compromiso inicial de tres meses.",
       "El primer pago es trimestral.",
-      "Depósito de reserva de plaza: 20 €."
+      "Depósito de reserva de plaza: 20 €."
     ],
     "pendiente": "Pendiente de confirmar: cómo se aplica el depósito al importe final, fechas de abono, renovación, cancelación e impuestos."
   }

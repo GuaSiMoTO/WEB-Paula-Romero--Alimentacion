@@ -65,13 +65,13 @@ describe('formato', () => {
 
 describe('asistente y WhatsApp en inglés', () => {
   it('mismo plan en los dos idiomas, motivos traducidos', () => {
-    const r = { revisiones: '1', grupo: 'no', acompanamiento: 'autonomia' } as const;
+    const r = { personalizado: 'adaptado', revisiones: '1', acompanamiento: 'autonomia' } as const;
     expect(recomendar(r, 'en').plan).toBe(recomendar(r, 'es').plan);
-    expect(recomendar(r, 'en').motivos[0]).toMatch(/check-in/);
+    expect(recomendar(r, 'en').motivos[1]).toMatch(/check-in/);
   });
   it('mensaje de WhatsApp en inglés con el nombre inglés del plan', () => {
-    const msg = mensajeWhatsApp({ plan: 'basico', motivos: [] }, 'entrenamiento', 'en');
-    expect(msg).toContain('Basic plan');
+    const msg = mensajeWhatsApp({ plan: 'esencial', motivos: [] }, 'entrenamiento', 'en');
+    expect(msg).toContain('Essential plan');
     expect(msg).toContain('fit my eating around my training');
     expect(mensajesDe('en').recurso('Guide')).toContain('“Guide”');
   });

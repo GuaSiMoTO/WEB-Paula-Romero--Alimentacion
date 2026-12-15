@@ -340,16 +340,17 @@ function unicos(carpeta, sufijo) {
       nombre: p.nombre,
       precio: p.precio,
       lema: p.lema,
+      ...(p.nota && {nota: p.nota}),
       revisiones: p.revisiones,
-      grupo: p.grupo ?? false,
       destacado: p.destacado ?? false,
     }
   }
   docs.push({
     _id: `planes${sufijo}`,
     _type: 'planes',
-    basico: plan('basico'),
-    premium: plan('premium'),
+    rutina: plan('rutina'),
+    esencial: plan('esencial'),
+    completo: plan('completo'),
     prestaciones: conClaves(planesJson.prestaciones, 'prestaciones').map((x) => ({
       _type: 'prestacion',
       ...x,

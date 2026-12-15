@@ -3,10 +3,16 @@ import {defineArrayMember, defineField, defineType} from 'sanity'
 import {obligatorioEnEspanol, soloEnEspanol} from '../idioma'
 
 /**
- * Los dos planes son fijos (el asistente «Encuentra tu plan» y la comparativa
- * dependen de ellos), así que se editan como dos campos y no como una lista.
+ * Los tres planes son fijos (el asistente «Encuentra tu plan» y la comparativa
+ * dependen de ellos), así que se editan como tres campos y no como una lista.
  */
-const plan = (name: 'basico' | 'premium', title: string) =>
+const PLANES = [
+  {name: 'rutina', title: 'Rutina'},
+  {name: 'esencial', title: 'Esencial'},
+  {name: 'completo', title: 'Completo'},
+] as const
+
+const plan = (name: string, title: string) =>
   defineField({
     name,
     title,
@@ -23,18 +29,19 @@ const plan = (name: 'basico' | 'premium', title: string) =>
       }),
       defineField({name: 'lema', title: 'Lema', type: 'string'}),
       defineField({
+        name: 'nota',
+        title: 'Nota',
+        description: 'Aviso corto bajo el lema, por ejemplo que el plan no es personalizado. Opcional.',
+        type: 'text',
+        rows: 2,
+      }),
+      defineField({
         name: 'revisiones',
         title: 'Revisiones al mes',
         type: 'number',
         hidden: soloEnEspanol,
+        description: '0 si el plan no incluye revisiones.',
         validation: (r) => [obligatorioEnEspanol(r), r.integer().min(0)],
-      }),
-      defineField({
-        name: 'grupo',
-        title: 'Incluye el grupo de WhatsApp',
-        type: 'boolean',
-        hidden: soloEnEspanol,
-        initialValue: false,
       }),
       defineField({
         name: 'destacado',
@@ -51,8 +58,7 @@ export const planes = defineType({
   title: 'Planes y precios',
   type: 'document',
   fields: [
-    plan('basico', 'Plan Básico'),
-    plan('premium', 'Plan Premium'),
+    ...PLANES.map((p) => plan(p.name, `Plan ${p.title}`)),
     defineField({
       name: 'prestaciones',
       title: 'Tabla comparativa',
@@ -69,26 +75,21 @@ export const planes = defineType({
               type: 'string',
               validation: (r) => r.required(),
             }),
-            defineField({
-              name: 'basico',
-              title: 'Básico',
-              description: '«Sí», «No» o un número.',
-              type: 'string',
-              validation: (r) => r.required(),
-            }),
-            defineField({
-              name: 'premium',
-              title: 'Premium',
-              description: '«Sí», «No» o un número.',
-              type: 'string',
-              validation: (r) => r.required(),
-            }),
+            ...PLANES.map((p) =>
+              defineField({
+                name: p.name,
+                title: p.title,
+                description: '«Sí», «No», un número o un texto corto (p. ej., «personalizado, cada mes»).',
+                type: 'string',
+                validation: (r) => r.required(),
+              }),
+            ),
           ],
           preview: {
-            select: {title: 'label', basico: 'basico', premium: 'premium'},
-            prepare: ({title, basico, premium}) => ({
+            select: {title: 'label', rutina: 'rutina', esencial: 'esencial', completo: 'completo'},
+            prepare: ({title, rutina, esencial, completo}) => ({
               title,
-              subtitle: `Básico: ${basico} · Premium: ${premium}`,
+              subtitle: `Rutina: ${rutina} · Esencial: ${esencial} · Completo: ${completo}`,
             }),
           },
         }),

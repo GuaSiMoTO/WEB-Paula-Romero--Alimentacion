@@ -65,7 +65,7 @@ const es = {
   planes: {
     kicker: 'Planes adaptados a tu estilo de vida',
     titulo: 'Elige cómo quieres que te acompañe',
-    lead: 'Los dos planes incluyen tu planificación personalizada. La diferencia está en la frecuencia de revisiones y la comunidad.',
+    lead: 'Desde un menú orientativo para coger rutina hasta un plan personalizado con revisiones. Elige el acompañamiento que necesitas.',
     badge: 'Más acompañamiento',
     porMes: '/mes',
     noIncluido: ' (no incluido)',
@@ -148,7 +148,7 @@ const es = {
     recomendado: 'Tu plan recomendado',
     hablemos: 'Hablemos',
     planNombre: 'Plan {nombre}',
-    ambos: 'Los dos pueden encajar contigo',
+    ambos: 'Más de un plan puede encajar contigo',
     porque: 'Por qué te lo recomiendo:',
     solicitar: 'Solicitar plaza por WhatsApp',
     hablar: 'Hablar con Paula por WhatsApp',
@@ -168,6 +168,16 @@ const es = {
         ],
       },
       {
+        name: 'personalizado',
+        legend: '¿Buscas un plan personalizado?',
+        ayuda: 'El plan Rutina es un menú orientativo de 6 semanas; Esencial y Completo se adaptan a tu vida.',
+        opciones: [
+          ['orientativo', 'Quiero un menú orientativo para empezar'],
+          ['adaptado', 'Quiero un plan adaptado a mi vida'],
+          ['nose', 'No lo sé'],
+        ],
+      },
+      {
         name: 'revisiones',
         legend: '¿Cada cuánto te gustaría revisar tu progreso?',
         ayuda: 'En cada revisión vemos tu evolución y ajusto tu plan.',
@@ -175,16 +185,6 @@ const es = {
           ['1', 'Una vez al mes'],
           ['2', 'Dos veces al mes'],
           ['nose', 'No lo sé todavía'],
-        ],
-      },
-      {
-        name: 'grupo',
-        legend: '¿Te gustaría formar parte de un grupo exclusivo de WhatsApp?',
-        ayuda: 'Un espacio de comunidad con otras personas del plan Premium.',
-        opciones: [
-          ['si', 'Sí, me motiva la comunidad'],
-          ['no', 'No, prefiero algo individual'],
-          ['igual', 'Me da igual'],
         ],
       },
       {
@@ -204,7 +204,7 @@ const es = {
     nombre: 'Nombre',
     contacto: 'Email o teléfono',
     plan: 'Plan que te interesa',
-    planOpciones: ['Aún no lo sé', 'Básico', 'Premium', 'Recursos digitales', 'Move Space'],
+    planOpciones: ['Aún no lo sé', 'Plan Rutina', 'Plan Esencial', 'Plan Completo', 'Recursos digitales', 'Move Space'],
     mensaje: 'Mensaje',
     opcional: '(opcional)',
     ayudaMensaje: 'Por favor, no incluyas datos de salud: los hablaremos en la valoración inicial.',
@@ -241,7 +241,7 @@ const es = {
     },
     asesoramiento: {
       titulo: 'Asesoramiento y planes',
-      descripcion: 'Cómo funciona el asesoramiento nutricional online: valoración inicial, planificación individualizada, Stenfit, revisiones y planes Básico y Premium.',
+      descripcion: 'Cómo funciona el asesoramiento nutricional online: valoración inicial, planificación individualizada, Stenfit, revisiones y planes Rutina, Esencial y Completo.',
       kicker: 'Asesoramiento',
       cabecera: 'Planes adaptados a tu estilo de vida',
       lead: 'Cada planificación se adapta a tu rutina, horarios, preferencias, objetivos, nivel de actividad y deportes que practiques.',
@@ -253,7 +253,7 @@ const es = {
     },
     plan: {
       titulo: 'Encuentra tu plan',
-      descripcion: 'Responde cuatro preguntas y descubre si el plan Básico o el Premium encaja mejor contigo. Sin datos personales ni de salud.',
+      descripcion: 'Responde cuatro preguntas y descubre qué plan encaja mejor contigo: Rutina, Esencial o Completo. Sin datos personales ni de salud.',
     },
     recursos: {
       titulo: 'Recursos digitales',
@@ -386,7 +386,7 @@ const en: Textos = {
   planes: {
     kicker: 'Plans that fit your lifestyle',
     titulo: 'Choose how you want me to support you',
-    lead: 'Both plans include your personalised plan. The difference is how often we check in and the community.',
+    lead: 'From a guideline menu to build a routine to a personalised plan with check-ins. Choose the support you need.',
     badge: 'More support',
     porMes: '/month',
     noIncluido: ' (not included)',
@@ -469,7 +469,7 @@ const en: Textos = {
     recomendado: 'Your recommended plan',
     hablemos: 'Let’s talk',
     planNombre: '{nombre} plan',
-    ambos: 'Either plan could suit you',
+    ambos: 'More than one plan could suit you',
     porque: 'Why I recommend it:',
     solicitar: 'Request a place on WhatsApp',
     hablar: 'Talk to Paula on WhatsApp',
@@ -489,6 +489,16 @@ const en: Textos = {
         ],
       },
       {
+        name: 'personalizado',
+        legend: 'Are you looking for a personalised plan?',
+        ayuda: 'The Routine plan is a 6-week guideline menu; Essential and Complete are tailored to your life.',
+        opciones: [
+          ['orientativo', 'I want a guideline menu to get started'],
+          ['adaptado', 'I want a plan tailored to my life'],
+          ['nose', 'I’m not sure'],
+        ],
+      },
+      {
         name: 'revisiones',
         legend: 'How often would you like to review your progress?',
         ayuda: 'At each check-in we look at how you’re doing and I adjust your plan.',
@@ -496,16 +506,6 @@ const en: Textos = {
           ['1', 'Once a month'],
           ['2', 'Twice a month'],
           ['nose', 'I don’t know yet'],
-        ],
-      },
-      {
-        name: 'grupo',
-        legend: 'Would you like to join an exclusive WhatsApp group?',
-        ayuda: 'A community space with other people on the Premium plan.',
-        opciones: [
-          ['si', 'Yes, community motivates me'],
-          ['no', 'No, I prefer something one-to-one'],
-          ['igual', 'I don’t mind'],
         ],
       },
       {
@@ -525,7 +525,7 @@ const en: Textos = {
     nombre: 'Name',
     contacto: 'Email or phone',
     plan: 'Plan you’re interested in',
-    planOpciones: ['Not sure yet', 'Basic', 'Premium', 'Digital resources', 'Move Space'],
+    planOpciones: ['Not sure yet', 'Routine plan', 'Essential plan', 'Complete plan', 'Digital resources', 'Move Space'],
     mensaje: 'Message',
     opcional: '(optional)',
     ayudaMensaje: 'Please don’t include health information: we’ll go over it in the initial assessment.',
@@ -562,7 +562,7 @@ const en: Textos = {
     },
     asesoramiento: {
       titulo: 'Coaching and plans',
-      descripcion: 'How online nutrition coaching works: initial assessment, personalised planning, Stenfit, check-ins, and the Basic and Premium plans.',
+      descripcion: 'How online nutrition coaching works: initial assessment, personalised planning, Stenfit, check-ins, and the Routine, Essential and Complete plans.',
       kicker: 'Coaching',
       cabecera: 'Plans that fit your lifestyle',
       lead: 'Every plan adapts to your routine, schedule, preferences, goals, activity level and the sports you do.',
@@ -574,7 +574,7 @@ const en: Textos = {
     },
     plan: {
       titulo: 'Find your plan',
-      descripcion: 'Answer four questions and find out whether the Basic or the Premium plan suits you better. No personal or health data.',
+      descripcion: 'Answer four questions and find out which plan suits you best: Routine, Essential or Complete. No personal or health data.',
     },
     recursos: {
       titulo: 'Digital resources',

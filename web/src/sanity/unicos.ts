@@ -6,6 +6,7 @@
  * - El menú (`nav`) se queda en el código: viene de los archivos locales.
  */
 import { consultar, limpiar } from './cliente';
+import { PLAN_IDS, type PlanId } from '../lib/planes';
 
 type Doc = Record<string, any>;
 type Idioma = 'es' | 'en';
@@ -70,17 +71,17 @@ export async function cargarUnicos() {
   const planes = (idioma: Idioma) => {
     const es = doc('planes', 'es');
     const p = doc('planes', idioma);
-    const plan = (id: 'basico' | 'premium') => ({
+    const plan = (id: PlanId) => ({
       id,
       nombre: p[id]?.nombre ?? es[id].nombre,
       precio: es[id].precio,
       lema: p[id]?.lema ?? es[id].lema,
-      revisiones: es[id].revisiones,
-      grupo: es[id].grupo ?? false,
+      ...((p[id]?.nota ?? es[id].nota) && { nota: p[id]?.nota ?? es[id].nota }),
+      revisiones: es[id].revisiones ?? 0,
       ...(es[id].destacado && { destacado: true }),
     });
     return {
-      planes: [plan('basico'), plan('premium')],
+      planes: PLAN_IDS.map(plan),
       prestaciones: p.prestaciones ?? [],
       condiciones: {
         ...p.condiciones,

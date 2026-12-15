@@ -2,37 +2,43 @@ import { describe, expect, it } from 'vitest';
 import { recomendar, mensajeWhatsApp, type Respuestas } from '../src/lib/recommend';
 import { buildWaLink, mensajes } from '../src/lib/whatsapp';
 
+const pers = ['orientativo', 'adaptado', 'nose'] as const;
 const revs = ['1', '2', 'nose'] as const;
-const grupos = ['si', 'no', 'igual'] as const;
 const acomp = ['autonomia', 'cercano', 'nose'] as const;
 
 describe('recomendar', () => {
-  it('Premium si quiere dos revisiones', () => {
-    expect(recomendar({ revisiones: '2', grupo: 'no', acompanamiento: 'autonomia' }).plan).toBe('premium');
+  it('Completo si quiere dos revisiones', () => {
+    expect(recomendar({ personalizado: 'adaptado', revisiones: '2', acompanamiento: 'autonomia' }).plan).toBe('completo');
   });
-  it('Premium si quiere el grupo exclusivo aunque elija una revisión', () => {
-    expect(recomendar({ revisiones: '1', grupo: 'si', acompanamiento: 'autonomia' }).plan).toBe('premium');
+  it('Completo si prefiere seguimiento cercano, aunque buscara algo orientativo', () => {
+    expect(recomendar({ personalizado: 'orientativo', revisiones: 'nose', acompanamiento: 'cercano' }).plan).toBe('completo');
   });
-  it('Premium si prefiere seguimiento cercano', () => {
-    expect(recomendar({ revisiones: 'nose', grupo: 'igual', acompanamiento: 'cercano' }).plan).toBe('premium');
-  });
-  it('Básico con una revisión, sin grupo y autonomía', () => {
-    const r = recomendar({ revisiones: '1', grupo: 'no', acompanamiento: 'autonomia' });
-    expect(r.plan).toBe('basico');
+  it('Esencial con plan adaptado, una revisión y autonomía', () => {
+    const r = recomendar({ personalizado: 'adaptado', revisiones: '1', acompanamiento: 'autonomia' });
+    expect(r.plan).toBe('esencial');
     expect(r.motivos.length).toBe(3);
   });
+  it('Esencial si pide una revisión al mes aunque buscara algo orientativo (Rutina no tiene revisiones)', () => {
+    expect(recomendar({ personalizado: 'orientativo', revisiones: '1', acompanamiento: 'nose' }).plan).toBe('esencial');
+  });
+  it('Rutina si busca un menú orientativo y no pide revisiones', () => {
+    const r = recomendar({ personalizado: 'orientativo', revisiones: 'nose', acompanamiento: 'autonomia' });
+    expect(r.plan).toBe('rutina');
+    expect(r.motivos.length).toBe(2);
+  });
   it('Indeciso si no hay preferencias claras', () => {
-    expect(recomendar({ revisiones: 'nose', grupo: 'igual', acompanamiento: 'nose' }).plan).toBe('indeciso');
-    expect(recomendar({ revisiones: 'nose', grupo: 'no', acompanamiento: 'nose' }).plan).toBe('indeciso');
+    expect(recomendar({ personalizado: 'nose', revisiones: 'nose', acompanamiento: 'nose' }).plan).toBe('indeciso');
+    expect(recomendar({ personalizado: 'adaptado', revisiones: 'nose', acompanamiento: 'nose' }).plan).toBe('indeciso');
   });
 
   it('cubre las 27 combinaciones de forma coherente con las reglas', () => {
-    for (const revisiones of revs) for (const grupo of grupos) for (const acompanamiento of acomp) {
-      const resp: Respuestas = { revisiones, grupo, acompanamiento };
+    for (const personalizado of pers) for (const revisiones of revs) for (const acompanamiento of acomp) {
+      const resp: Respuestas = { personalizado, revisiones, acompanamiento };
       const { plan, motivos } = recomendar(resp);
-      const quierePremium = revisiones === '2' || grupo === 'si' || acompanamiento === 'cercano';
-      const quiereBasico = revisiones === '1' || acompanamiento === 'autonomia';
-      const esperado = quierePremium ? 'premium' : quiereBasico ? 'basico' : 'indeciso';
+      const orientativo = personalizado === 'orientativo';
+      const quiereCompleto = revisiones === '2' || acompanamiento === 'cercano';
+      const quiereEsencial = revisiones === '1' || (acompanamiento === 'autonomia' && !orientativo);
+      const esperado = quiereCompleto ? 'completo' : quiereEsencial ? 'esencial' : orientativo ? 'rutina' : 'indeciso';
       expect(plan, JSON.stringify(resp)).toBe(esperado);
       expect(motivos.length).toBeGreaterThan(0);
     }
@@ -41,8 +47,8 @@ describe('recomendar', () => {
 
 describe('mensajes de WhatsApp', () => {
   it('incluye plan y objetivo', () => {
-    const msg = mensajeWhatsApp({ plan: 'premium', motivos: [] }, 'habitos');
-    expect(msg).toContain('plan Premium');
+    const msg = mensajeWhatsApp({ plan: 'completo', motivos: [] }, 'habitos');
+    expect(msg).toContain('plan Completo');
     expect(msg).toContain('mejorar mis hábitos');
   });
   it('mensaje de dudas cuando está indeciso', () => {
